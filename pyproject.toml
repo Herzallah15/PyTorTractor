@@ -18,6 +18,7 @@ dependencies = [
 
 [project.optional-dependencies]
 plot = ["matplotlib"]
+test = ["matplotlib", "pytest", "sympy"]
 
 [tool.setuptools.packages.find]
 include = ["pytortractor*"]
