@@ -1,4 +1,8 @@
-"""Contraction paths, cluster plans and the out-of-memory fallback."""
+"""Contraction paths, cluster plans and the out-of-memory fallback of the stacked engine.
+
+The tests that go through ``PyCorrTorch`` use ``engine="stacked"``; the factorized engine
+has its own tests in ``test_engine.py``.
+"""
 
 import numpy as np
 import opt_einsum as oe
@@ -104,10 +108,10 @@ def npi_setup(wick):
 
 def test_large_contraction_uses_searched_path(toy, wick):
     path, ops = npi_setup(wick)
-    run_correlator(toy, path, [o.hadron() for o in ops], 2, 0)
+    run_correlator(toy, path, [o.hadron() for o in ops], 2, 0, engine="stacked")
     assert len(paths.SEARCHED_PATHS) > 0
     n = len(paths.SEARCHED_PATHS)
-    run_correlator(toy, path, [o.hadron() for o in ops], 3, 1)
+    run_correlator(toy, path, [o.hadron() for o in ops], 3, 1, engine="stacked")
     assert len(paths.SEARCHED_PATHS) == n
 
 
@@ -126,7 +130,7 @@ def test_out_of_memory_falls_back_to_chunks(toy, wick, monkeypatch):
         return real_contract(expression, *operands, **kwargs)
 
     monkeypatch.setattr(single.oe, "contract", flaky_contract)
-    got = run_correlator(toy, path, [o.hadron() for o in ops], 2, 0)
+    got = run_correlator(toy, path, [o.hadron() for o in ops], 2, 0, engine="stacked")
     assert calls["failed"] > 0 and calls["chunks"] > 0
     assert_close(got, expected)
 
@@ -146,7 +150,7 @@ def test_chunks_are_halved_until_they_fit(toy, wick, monkeypatch):
         return real_contract(expression, *operands, **kwargs)
 
     monkeypatch.setattr(single.oe, "contract", picky_contract)
-    got = run_correlator(toy, path, [o.hadron() for o in ops], 2, 0)
+    got = run_correlator(toy, path, [o.hadron() for o in ops], 2, 0, engine="stacked")
     assert (1, 1) in sizes and any(y * z > 1 for y, z in sizes)
     assert_close(got, expected)
 
@@ -162,4 +166,4 @@ def test_chunking_gives_up_eventually(toy, wick, monkeypatch):
 
     monkeypatch.setattr(single.oe, "contract", failing_contract)
     with pytest.raises(RuntimeError, match="minimal operations"):
-        run_correlator(toy, path, [o.hadron() for o in ops], 2, 0)
+        run_correlator(toy, path, [o.hadron() for o in ops], 2, 0, engine="stacked")

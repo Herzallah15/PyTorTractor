@@ -8,6 +8,10 @@
     a sum of diagrams.
 """
 
+from ..logs import get_logger
+
+log = get_logger(__name__)
+
 
 class dgrm_container:
     def __init__(self, *dgrms):
@@ -25,7 +29,7 @@ class dgrm_container:
         simsp1 = []
         seen = set()
         counter = 0
-        print(f"Start simplifying {len(sp1)} diagrams")
+        log.info(f"Start simplifying {len(sp1)} diagrams")
         for i1 in range(len(sp1)):
             if i1 in seen:
                 continue
@@ -39,8 +43,8 @@ class dgrm_container:
                     simsp1[-1] = simsp1[-1] + sp1[i2]
                     seen.add(i2)
             if i1 % 100 == 0 and i1 != 0:
-                print(f"*** Simplifying went through diagram {i1} ***")
-        print(f" {counter} diagrams have been reduced")
+                log.info(f"*** Simplifying went through diagram {i1} ***")
+        log.info(f" {counter} diagrams have been reduced")
         return [diagram for diagram in simsp1 if isinstance(diagram, dgrm) and diagram.gff() != 0]
 
     def __add__(self, other):

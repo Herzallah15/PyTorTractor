@@ -10,6 +10,10 @@ import h5py
 import numpy as np
 import torch
 
+from ..logs import get_logger
+
+log = get_logger(__name__)
+
 erp_0 = "Unrecognized path. When including displacement, the path is expected to be of the form px(int)_py(int)_pz(int)_ddir(int)_dlen(int)_t(int)"
 erp_1 = "When including displacement, the path is expected to be of the form px(int)_py(int)_pz(int)_ddir0_dlen0_t(int)"
 erp_2 = "Unrecognized path. The path is expected to be px(int)_py(int)_pz(int)_ddir0_t(int)"
@@ -106,7 +110,7 @@ def PyTor_MDoublet(
             if Use_Doublet_Identity:
                 re_construct_group = [group for group in MD_SuperTensor_Dict]
             else:
-                print(r"MD_Tensor has been successfully constructed")
+                log.info("MD_Tensor has been successfully constructed")
                 return MD_SuperTensor_Dict
         elif isinstance(Use_Doublet_Identity, str):
             re_construct_group = [Use_Doublet_Identity]
@@ -121,7 +125,7 @@ def PyTor_MDoublet(
                 MD_SuperTensor_Dict[displacement_mq] = MD_SuperTensor_Dict[group].conj().T
                 if verbose:
                     print(f"The group {displacement_mq} has been constructed from {group}")
-    print(r"MD_Tensor has been successfully constructed")
+    log.info("MD_Tensor has been successfully constructed")
     return MD_SuperTensor_Dict
 
 
@@ -166,7 +170,7 @@ def _apply_triplet_identity(MT_SuperTensor_Dict, Use_Triplet_Identity, verbose):
             if Use_Triplet_Identity:
                 re_construct_group = [group for group in MT_SuperTensor_Dict]
             else:
-                print(r"MT_Tensor has been successfully constructed")
+                log.info("MT_Tensor has been successfully constructed")
                 return MT_SuperTensor_Dict
         elif isinstance(Use_Triplet_Identity, str):
             re_construct_group = [Use_Triplet_Identity]
@@ -206,7 +210,7 @@ def _apply_triplet_identity(MT_SuperTensor_Dict, Use_Triplet_Identity, verbose):
                     print(
                         f"The groups {displacement_q2} and {displacement_q3} have been constructed from {group}"
                     )
-    print(r"MT_Tensor has been successfully constructed")
+    log.info("MT_Tensor has been successfully constructed")
     return MT_SuperTensor_Dict
 
 

@@ -40,7 +40,8 @@ def test_bar_reverses_and_conjugates_the_quarks(state):
     b = bar(state)
     assert b.ghdrn_t() == state.ghdrn_t() + "B" and b.gbarness()
     assert b.gqrks() == [q[:-1] if q.endswith("B") else q + "B" for q in reversed(state.gqrks())]
-    back = quiet(bar, b)
+    with pytest.warns(UserWarning, match="bar of a hadron already in bar"):
+        back = quiet(bar, b)
     assert back.ghdrn_t() == state.ghdrn_t() and back.gqrks() == state.gqrks()
 
 

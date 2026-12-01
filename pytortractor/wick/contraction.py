@@ -11,8 +11,11 @@ Time-slice labels: ``0`` = source, ``1`` = sink, ``2``/``3`` = current insertion
 
 from itertools import combinations
 
+from ..logs import get_logger
 from .diagrams import dgrm, dgrm_container, einzigartige_prpgtrs, prpgtr, sgn_dgrm, tl_ff_prp
 from .hadrons import h2, h3, h4, hdrn, mh2, mh3, mh4, mhdrn
+
+log = get_logger(__name__)
 
 
 # creatogram         takes           quark     line   of      the     form
@@ -65,17 +68,16 @@ def creatograms(quarkline):
     for flavor in quarkline:
         if flavor[-1] != "B":
             flavorlist.append(flavor)
-    print(f"We have following flavors {flavorlist}")
+    log.info(f"We have following flavors {flavorlist}")
     for flavor in flavorlist:
         flavorB = flavor + "B"
-        print(f"Obtain propagators for the {flavor} quarks...")
+        log.info(f"Obtain propagators for the {flavor} quarks...")
         sets_of_flvr[flavor] = contractor(quarkline[flavor], quarkline[flavorB])
         if len(sets_of_flvr[flavor]) == 0:
             raise TypeError("Failed to remove redundant correlators")
-        print("Done.")
     final_diagram_list = []
-    print("Multiply now the propagators with each others (redundant ones are not considered) and ")
-    print("assign with each diagram the correct sign due to Grassmann-Algebra")
+    log.info("Multiply now the propagators with each others (redundant ones are not considered) and "
+             "assign with each diagram the correct sign due to Grassmann-Algebra")
     if len(flavorlist) == 1:
         flvr1 = flavorlist[0]
         for diagram in sets_of_flvr[flvr1]:
@@ -84,7 +86,7 @@ def creatograms(quarkline):
             dgrmsing = sgn_dgrm(*final_diagram_list[i].gpropagators())
             nff = dgrmsing * final_diagram_list[i].gff()
             final_diagram_list[i] = dgrm(nff, *final_diagram_list[i].gpropagators())
-        print("Done.")
+        log.info("Done.")
     elif len(flavorlist) == 2:
         flvr1 = flavorlist[0]
         flvr2 = flavorlist[1]
@@ -95,7 +97,7 @@ def creatograms(quarkline):
             dgrmsing = sgn_dgrm(*final_diagram_list[i].gpropagators())
             nff = dgrmsing * final_diagram_list[i].gff()
             final_diagram_list[i] = dgrm(nff, *final_diagram_list[i].gpropagators())
-        print("Done.")
+        log.info("Done.")
     elif len(flavorlist) == 3:
         flvr1 = flavorlist[0]
         flvr2 = flavorlist[1]
@@ -109,7 +111,7 @@ def creatograms(quarkline):
             dgrmsing = sgn_dgrm(*final_diagram_list[i].gpropagators())
             nff = dgrmsing * final_diagram_list[i].gff()
             final_diagram_list[i] = dgrm(nff, *final_diagram_list[i].gpropagators())
-        print("Done.")
+        log.info("Done.")
     elif len(flavorlist) == 4:
         flvr1 = flavorlist[0]
         flvr2 = flavorlist[1]
@@ -125,14 +127,11 @@ def creatograms(quarkline):
             dgrmsing = sgn_dgrm(*final_diagram_list[i].gpropagators())
             nff = dgrmsing * final_diagram_list[i].gff()
             final_diagram_list[i] = dgrm(nff, *final_diagram_list[i].gpropagators())
-        print("Done.")
+        log.info("Done.")
     else:
-        print("Ask Herz to update the wicktract-code")
-        print("to involve more than 4 different flavors at the same time!")
-        raise TypeError("Error!")
-    print("Done.")
-    print(f"In total, for this correlator there are {len(final_diagram_list)} diagrams")
-    print(" ")
+        raise TypeError("Ask Herz to update the wicktract-code to involve more than 4 different "
+                        "flavors at the same time!")
+    log.info(f"In total, for this correlator there are {len(final_diagram_list)} diagrams")
     return dgrm_container(*final_diagram_list)
 
 
@@ -254,9 +253,8 @@ class OpTimeSlice:
         for nr1 in number_of_quarks:
             for nr2 in number_of_quarks:
                 if nr1 != nr2:
-                    print("You have a superposition of quarks")
-                    print(" with different number of quarks in each term")
-                    raise TypeError(f"Error!")
+                    raise TypeError("You have a superposition of quarks with different number of quarks "
+                                    "in each term")
         return [quarks_on_time, number_of_quarks[0]]
 
     def organizeq_qb(self, grassmann):
@@ -407,11 +405,10 @@ class wicktract:
             for r in range(1, N + 1):
                 result.extend(combinations(pairs, r))
             comList = [list(comb) for comb in result]
-            print(
+            log.info(
                 f"{len(comList)} combinations have been generated to do simplifications due to Collin's coefficients"
             )
-            print("Perform now the final simplification...")
-            print("")
+            log.info("Perform now the final simplification...")
             return comList
 
         p_sp0 = ["Sigma", "SigmaB", "xi", "xiB", "nucleon", "nucleonB", "lambda", "lambdaB"]
@@ -579,38 +576,30 @@ class wicktract:
     def Laudtracto(self):
         sp1 = self.final_super_position_of_maps()
         final_result = []
-        print(f"In total there are {len(sp1)} Correlator/s")
-        print(" ")
+        log.info(f"In total there are {len(sp1)} Correlator/s")
         c_counter = 1
         for sr_position in sp1:
-            print(f"****** Obtain Diagrams for Correlator {c_counter} ******")
+            log.info(f"****** Obtain Diagrams for Correlator {c_counter} ******")
             final_result.append(creatograms(sp1[sr_position]))
             c_counter += 1
-        print("**********************************************")
         if len(sp1) > 1:
-            print("Now add all diagrams of different correlators to each other")
-            print(" ")
+            log.info("Now add all diagrams of different correlators to each other")
             total_diagrams = []
             for dgr_container in final_result:
                 total_diagrams.extend(dgr_container.gdiagrams())
-            print(
+            log.info(
                 f"All diagrams are added into one correlator. There are {len(total_diagrams)} diagrams"
             )
             # sp1 = dgrm_container(*total_diagrams).gdgrms()
             sp1 = dgrm_container(*total_diagrams)
             do_extra_simplification = True
-            print(" ")
-            print("**********************************************")
         elif len(sp1) == 1:
-            print(" ")
             total_diagrams = []
             for dgr_container in final_result:
                 total_diagrams.extend(dgr_container.gdiagrams())
             # sp1 = dgrm_container(*total_diagrams).gdiagrams()
             sp1 = dgrm_container(*total_diagrams)
             do_extra_simplification = False
-            print(" ")
-            print("********")
         else:
             raise TypeError("Failed to identity correlators")
         extract_colbaryons_pairs = self.squark_pair()
@@ -630,14 +619,14 @@ class wicktract:
                     for exchanging_pair_list in extract_colbaryons_pairs:
                         rewritten_diagram = DiagramRewriter(sp1[i2], exchanging_pair_list)
                         if sp1[i1] == rewritten_diagram:
-                            print(f"Diagram {i2} has been added to diagram {i1}")
+                            log.debug(f"Diagram {i2} has been added to diagram {i1}")
                             counter += 1
                             simsp1[-1] = simsp1[-1] + rewritten_diagram
                             seen.add(i2)
                             break
                 if i1 % 10 == 0 and i1 != 0:
-                    print(f"****** Simplifying went through diagram {i1} ******")
-            print(f" {counter} diagrams have been reduced")
+                    log.info(f"****** Simplifying went through diagram {i1} ******")
+            log.info(f" {counter} diagrams have been reduced")
             sp1 = (
                 dgrm_container(*simsp1).gdgrms()
                 if do_extra_simplification
@@ -645,7 +634,7 @@ class wicktract:
             )
         else:
             sp1 = sp1.gdgrms() if do_extra_simplification else sp1.gdiagrams()
-        print("To visualize the diagrams use the attribute bulavision() ")
+        log.info("To visualize the diagrams use the attribute bulavision()")
         return sp1
 
 

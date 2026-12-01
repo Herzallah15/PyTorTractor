@@ -13,8 +13,11 @@ import os
 
 import h5py
 
+from ..logs import get_logger
 from .hadron import Hadron
 from .naming import momentum, momentumMH
+
+log = get_logger(__name__)
 
 
 def _flavor_specify(strngnss, hdrn_flvr):
@@ -209,7 +212,7 @@ class TwoHadron:
             self.two_H_path = (
                 "/" + Hierarchy_0 + "/" + Hierarchy_1 + "/" + Hierarchy_2 + "/" + Hierarchy_3
             )
-            print(f"Path of the two hadron operator: {self.two_H_path}")
+            log.info(f"Path of the two hadron operator: {self.two_H_path}")
             self.N, self.Numerical_Coefficients, self.Hadron_TotalCombi = _read_operator_table(
                 self.File_Info_Path, self.two_H_path, self.Position
             )
@@ -269,7 +272,7 @@ class TwoHadron:
             self.two_H_path = (
                 "/" + Hierarchy_0 + "/" + Hierarchy_1 + "/" + Hierarchy_2 + "/" + Hierarchy_3
             )
-            print(f"Path of the two hadron operator: {self.two_H_path}")
+            log.info(f"Path of the two hadron operator: {self.two_H_path}")
             self.N, self.Numerical_Coefficients, self.Hadron_TotalCombi = _read_operator_table(
                 self.File_Info_Path, self.two_H_path, self.Position
             )
@@ -418,7 +421,7 @@ class ThreeHadron:
         self.three_H_path = (
             "/" + Hierarchy_0 + "/" + Hierarchy_1 + "/" + Hierarchy_2 + "/" + Hierarchy_3
         )
-        print(f"Path of the three hadron operator: {self.three_H_path}")
+        log.info(f"Path of the three hadron operator: {self.three_H_path}")
         self.N, self.Numerical_Coefficients, self.Hadron_TotalCombi = _read_operator_table(
             self.File_Info_Path, self.three_H_path, self.Position
         )

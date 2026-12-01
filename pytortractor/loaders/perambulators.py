@@ -11,6 +11,13 @@ import h5py
 import numpy as np
 import torch
 
+from ..logs import get_logger
+
+log = get_logger(__name__)
+_DUPLICATE = ("The group {} appears more than one time! Add Double_Reading = True or provide "
+              "Path_Perambulator that contain only unique groups of srcTime_snkTime. "
+              "Error in reading data from Path_Perambulator")
+
 
 def srcsnk_exchanger(group):
     parts = group.split("_")
@@ -62,13 +69,7 @@ def PyTor_Perambulator(
                 selected_pathes = [group for group in yunus01]
             for t_c, srcTime_snkTime_group in enumerate(selected_pathes):
                 if srcTime_snkTime_group in seen_gropus and not Double_Reading:
-                    print(
-                        f"The group {srcTime_snkTime_group} appears more than one time! Add Double_Reading = True"
-                    )
-                    print(
-                        "or provide Path_Perambulator that contain only unique groups of srcTime_snkTime"
-                    )
-                    raise ValueError("Error in reading data from Path_Perambulator")
+                    raise ValueError(_DUPLICATE.format(srcTime_snkTime_group))
                 else:
                     seen_gropus.add(srcTime_snkTime_group)
                 yunus1 = yunus01[f"{srcTime_snkTime_group}"]
@@ -116,7 +117,7 @@ def PyTor_Perambulator(
                         print(
                             f" Perambulator for {ex_srcsnk} has been constructed using infos about {srcTime_snkTime_group}!"
                         )
-    print(r"Perambulator_Tensor has been successfully constructed")
+    log.info("Perambulator_Tensor has been successfully constructed")
     return P_SuperTenspr_Dict
 
 
@@ -173,13 +174,7 @@ def PyTor_SG_Perambulator(
             ]
             for t_c, srcTime_snkTime_group in enumerate(yunus01):
                 if srcTime_snkTime_group in seen_gropus and not Double_Reading:
-                    print(
-                        f"The group {srcTime_snkTime_group} appears more than one time! Add Double_Reading = True"
-                    )
-                    print(
-                        "or provide Path_Perambulator that contain only unique groups of srcTime_snkTime"
-                    )
-                    raise ValueError("Error in reading data from Path_Perambulator")
+                    raise ValueError(_DUPLICATE.format(srcTime_snkTime_group))
                 else:
                     seen_gropus.add(srcTime_snkTime_group)
                 yunus1 = yunus01[f"{srcTime_snkTime_group}"]
@@ -214,7 +209,7 @@ def PyTor_SG_Perambulator(
                     print(
                         f" SG_Perambulator for {ex_srcsnk} has been constructed using infos about {srcTime_snkTime_group}!"
                     )
-    print(r"SG_Perambulator_Tensor has been successfully constructed")
+    log.info("SG_Perambulator_Tensor has been successfully constructed")
     coordinate_informations = GridCoordinateConverter(Ngrid, LatticeExtent, grd)
     return P_SuperTenspr_Dict, {
         "Momentum_offsets": offsets,

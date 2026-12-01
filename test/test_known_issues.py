@@ -18,14 +18,16 @@ from pytortractor.wick.states import Eta, Pion
 
 
 @pytest.mark.xfail(strict=True, raises=RuntimeError,
-                   reason="terms with different displacements in unequal numbers cannot be stacked")
+                   reason="stacked engine: terms with different displacements in unequal numbers cannot be stacked")
 def test_operator_with_unequal_numbers_of_displacements(toy, wick):
+    """Only the stacked engine; the factorized engine handles such operators
+    (``test_engine.py::test_operator_with_unequal_numbers_of_displacements``)."""
     path = wick("pion", (1, Pion(1)), (0, bar(Pion(1))))
     sink = ToyOperator((1, 0), [Term(1.0, (1, 3), (0, 1, 0)), Term(0.5, (2, 4), (0, 1, 0)), Term(0.3, (1, 1))])
     source = ToyOperator((0, 0), [Term(1.0, (3, 1))])
     expected = evaluate(read_diagrams(path), {o.position: o.reference_terms() for o in (sink, source)}, toy,
                         {1: 2, 0: 0})
-    assert_close(run_correlator(toy, path, [sink.hadron(), source.hadron()], 2, 0), expected)
+    assert_close(run_correlator(toy, path, [sink.hadron(), source.hadron()], 2, 0, engine="stacked"), expected)
 
 
 @pytest.mark.xfail(strict=True, raises=IndexError, reason="a diagram file without diagrams cannot be read")
