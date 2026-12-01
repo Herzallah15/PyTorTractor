@@ -153,7 +153,7 @@ hadrons. There are two engines to evaluate it:
   every distinct set of operators, also when it appears in several terms of multi-hadron
   operators or with the hadrons of a time slice numbered differently. Finding these
   distinct contractions is vectorised: for three-pion operators with 48 terms on each side
-  (652,032 cluster instances in the $3\pi \to 3\pi$ diagrams) it takes 0.7 s and leaves
+  (652,032 cluster instances in the 3π → 3π diagrams) it takes 0.7 s and leaves
   74,610 contractions.
 - **stacked** (version 2.0, `contraction/single.py`, `contraction/plan.py`): every
   combination of the terms of all hadrons of a cluster is enumerated and the
@@ -172,17 +172,17 @@ three-pion rows use the 304 diagrams of `WickDiagrams/3Pi_3Pi.hdf5`).
 `benchmarks/benchmark_engines.py` measures these numbers on your machine, e.g.
 `python benchmarks/benchmark_engines.py --cases 3pi --nev 32 --wick-3pi WickDiagrams/3Pi_3Pi.hdf5`.
 Diagram files are not part of the repository; without `--wick-3pi` the script generates
-the diagrams of $\pi^+\pi^+\pi^+$, which are fewer, so its three-pion times are shorter
+the diagrams of π⁺π⁺π⁺, which are fewer, so its three-pion times are shorter
 than in the table:
 
 | correlator | N_ev | stacked | factorized |
 |---|---|---|---|
-| $\pi \to \pi$ | 64 | 3 ms | 2 ms |
-| $\pi\pi \to \pi\pi$ ($I=1$) | 64 | 3.8 s, 950 MB | 0.022 s, 4 MB |
-| $3\pi \to 3\pi$, one product of single-pion operators | 16 | 9.6 s, 1.4 GB | 0.16 s, 10 MB |
-| $3\pi \to 3\pi$, one product of single-pion operators | 32 | 68 s, 2.0 GB | 0.41 s, 10 MB |
-| $3\pi \to 3\pi$, 6 x 6 terms of three-pion operators | 32 | not feasible: about 30 s and 1.4 GB of set-up per term, kept for all 36 terms | 0.66 s, 6 MB |
-| $\pi\pi N \to \pi\pi N$, one product | 16 | 60 s, 4.8 GB | 0.18 s, 17 MB |
+| π → π | 64 | 3 ms | 2 ms |
+| ππ → ππ (I = 1) | 64 | 3.8 s, 950 MB | 0.022 s, 4 MB |
+| 3π → 3π, one product of single-pion operators | 16 | 9.6 s, 1.4 GB | 0.16 s, 10 MB |
+| 3π → 3π, one product of single-pion operators | 32 | 68 s, 2.0 GB | 0.41 s, 10 MB |
+| 3π → 3π, 6 x 6 terms of three-pion operators | 32 | not feasible: about 30 s and 1.4 GB of set-up per term, kept for all 36 terms | 0.66 s, 6 MB |
+| ππN → ππN, one product | 16 | 60 s, 4.8 GB | 0.18 s, 17 MB |
 
 The first evaluation of a diagram file takes a few seconds more (clustering, layouts and
 contraction paths); it is reused for all further time pairs.
@@ -201,7 +201,7 @@ half of the available RAM by default. Options of `TorchTractor` (factorized engi
 | `compute_dtype=...` | precision of the contractions; default: the precision of the data, i.e. complex128 with the default loaders (see [Precision](#precision)) |
 
 If memory still runs out, the chunk is halved, and a single contraction is split into
-slices of its largest summed index. For the 36-term $3\pi \to 3\pi$ correlator above
+slices of its largest summed index. For the 36-term 3π → 3π correlator above
 with 16 eigenvectors, 8 sink times take 0.74 s as one sequence and 2.0 s one by one.
 
 The values of a sequence agree with those of single time slices up to rounding. Their last
@@ -299,12 +299,12 @@ use its internals:
 
 | reference | what it checks |
 |---|---|
-| correlators written out by hand from Wick's theorem (pion, kaon, nucleon, $\pi^+\pi^+$) | the diagram files and the full numerical result for simple cases |
+| correlators written out by hand from Wick's theorem (pion, kaon, nucleon, π⁺π⁺) | the diagram files and the full numerical result for simple cases |
 | an independent evaluator (`test/reference.py`) that contracts every Wick diagram as a single `einsum` with explicit spin sums | about 40 correlators with random operators: one and two hadrons, mesons and baryons, disconnected diagrams, three-point functions |
 | an unsimplified Wick contraction (`reference.brute_force_diagrams`) that sums over all quark pairings with their permutation signs | the generated diagrams of mesons, and the merging of baryon diagrams, which is exact for operators with the symmetry of real baryon operators |
 | exact Clebsch-Gordan coefficients (sympy) | the isospin tables used for two-hadron operators |
 
-Further tests cover the individual parts: HDF5 layouts and loaders, the $\gamma_5$
+Further tests cover the individual parts: HDF5 layouts and loaders, the γ₅
 reconstruction of backward perambulators, compressed mode triplets, naming of momenta
 and displacements, operator files (including the isospin-dependent sign of K Kbar
 terms) and correlator strings, clustering of diagrams, reuse
@@ -322,11 +322,11 @@ Known problems of the code are recorded in `test/test_known_issues.py` as tests 
 describe the correct behaviour and are marked `xfail(strict=True)`. They are reported as
 expected failures and turn into errors once a problem is fixed:
 
-- two entries of the isospin table for $\tfrac12 \otimes \tfrac32$ ($I=2$, $I_3=\pm1$) are swapped;
-- sparse-grid coordinates are correct only for lattice extent = (grid spacing)$^2$, which affects current insertions with non-zero momentum on other lattices;
+- two entries of the isospin table for 1/2 ⊗ 3/2 (I = 2, I₃ = ±1) are swapped;
+- sparse-grid coordinates are correct only for lattice extent = (grid spacing)², which affects current insertions with non-zero momentum on other lattices;
 - with the stacked engine, operators whose terms have different displacements in unequal
   numbers cannot be stacked (the factorized engine handles them);
-- a correlator without Wick diagrams (e.g. $\langle \pi^0 \bar\eta \rangle$) raises an error instead of returning zero;
+- a correlator without Wick diagrams (e.g. ⟨π⁰ η̄⟩) raises an error instead of returning zero;
 - `Use_Triplet_Identity` produces wrong group names for displaced triplets without `dlen`;
 - a few methods of the symbolic operator algebra are broken: `h4.__eq__`, the products `mh2 * mhdrn`,
   `mhdrn * h2` and `hdrn * mh3`, and `qrk.ghadron`.
