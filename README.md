@@ -32,6 +32,7 @@ pytortractor/          the package
 Source/                entry points with the version_1 module names
 test/                  unit tests on toy data (pytest)
 UnitTests/             regression tests against reference values (need the production data)
+regression/            additional tests on production data (pytest, run separately)
 Main/                  worked examples and test overview on toy data (Main.ipynb)
 CT.py                  example batch job (correlation matrix on a cluster)
 version_1/             previous version of the code
@@ -209,6 +210,19 @@ cd UnitTests
 python WD_Unit_Tests.py   # writes the Wick-diagram files used by the tests
 python Unit_Tests.py      # numerical regression tests
 ```
+
+`regression/` holds the same checks as pytest tests for the current package, together with
+a few additional ones (currents with unit mode doublets, hermiticity of a correlation matrix,
+regeneration of the Wick diagrams in `Basic_Tests.hdf5`). They are additional to the tests in
+`test/` and run separately:
+
+```bash
+python -m pytest regression
+```
+
+They read their input from `regression/data/`: perambulators, mode doublets and triplets,
+`Basic_Tests.hdf5` and the hadron-operator files. These files are not part of the repository
+because of their size. A test runs only if its files are present and is skipped otherwise.
 
 ## License
 
