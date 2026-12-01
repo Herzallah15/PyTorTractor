@@ -65,7 +65,22 @@ version_1/             previous version of the code
 
 ## Installation
 
+From PyPI:
+
 ```bash
+pip install pytortractor            # numpy, torch, h5py, opt_einsum
+pip install "pytortractor[plot]"    # additionally matplotlib, for drawing diagrams
+```
+
+`pip` installs the default build of PyTorch for your platform. For a particular build,
+e.g. one matching the CUDA version of a cluster, install `torch` first as described on
+pytorch.org and then `pytortractor`.
+
+From a clone of the repository, e.g. to run the tests:
+
+```bash
+git clone https://github.com/Herzallah15/PyTorTractor.git
+cd PyTorTractor
 pip install -e .            # numpy, torch, h5py, opt_einsum
 pip install -e ".[plot]"    # additionally matplotlib, for drawing diagrams
 pip install -e ".[test]"    # additionally matplotlib, pytest and sympy, for the tests and Main/Main.ipynb
