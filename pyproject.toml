@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,7 +8,26 @@ version = "2.1.0"
 description = "Hadronic correlation functions in the distillation (LapH) framework with PyTorch"
 readme = "README.md"
 requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Herzallah Alharazin" }]
+keywords = [
+    "lattice QCD",
+    "distillation",
+    "LapH",
+    "correlation functions",
+    "Wick contractions",
+    "hadron spectroscopy",
+    "PyTorch",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Physics",
+]
 dependencies = [
     "numpy",
     "torch",
@@ -19,6 +38,11 @@ dependencies = [
 [project.optional-dependencies]
 plot = ["matplotlib"]
 test = ["matplotlib", "pytest", "sympy"]
+
+[project.urls]
+Homepage = "https://github.com/Herzallah15/PyTorTractor"
+Repository = "https://github.com/Herzallah15/PyTorTractor"
+Issues = "https://github.com/Herzallah15/PyTorTractor/issues"
 
 [tool.setuptools.packages.find]
 include = ["pytortractor*"]

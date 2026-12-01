@@ -117,10 +117,21 @@ at the same time. `CT.py` shows a complete job that evaluates a correlation matr
 blocks of sink times: for every configuration and source time, the perambulators and
 modes of a block are read once and all matrix elements are evaluated for the whole block.
 
+Two- and three-hadron operators (`TwoHadron`, `ThreeHadron`) read the momenta, irrep
+rows and coefficients of their terms from the operator files
+(`meson_meson_operators.h5`, ...). The files of K Kbar operators list both orders of
+the K and the Kbar; the terms in the order opposite to `Hadron1, Hadron2` enter with
+the sign (-1)^(1-I), where I is the isospin of the K Kbar pair (see the README of the
+operator files). It is passed as `TwoHadron(..., isospin=0)` or `isospin=1`, and as
+`ThreeHadron(..., pair_isospin=...)` if hadrons 1 and 2 are a K and a Kbar;
+`Hadrons_from_Strings` takes it from the name of the operator (`isosinglet_kaon_kbar`,
+`isotriplet_kaon_kbar`). An operator that needs it raises an error without it.
+
 Status messages (progress of the Wick contraction, operator paths, loaders, finished
 correlators) are not printed by default; `pytortractor.set_verbose()` prints them,
 `set_verbose(False)` switches them off again. They go through the standard `logging`
-module (logger `"pytortractor"`).
+module (logger `"pytortractor"`). `get_best_device` prints the device it chooses only
+with `verbose=True`.
 
 All numbers are complex128 by default: the loaders (`cplx128=True`), `get_best_device`
 and the contractions. complex64 is used only when it is asked for explicitly, see
@@ -159,7 +170,10 @@ Time per (sink, source) pair after the first one and additional memory, on toy d
 with 2 CPU threads and complex128 (pions with four spin terms, nucleons with eight; the
 three-pion rows use the 304 diagrams of `WickDiagrams/3Pi_3Pi.hdf5`).
 `benchmarks/benchmark_engines.py` measures these numbers on your machine, e.g.
-`python benchmarks/benchmark_engines.py --cases 3pi --nev 32`:
+`python benchmarks/benchmark_engines.py --cases 3pi --nev 32 --wick-3pi WickDiagrams/3Pi_3Pi.hdf5`.
+Diagram files are not part of the repository; without `--wick-3pi` the script generates
+the diagrams of $\pi^+\pi^+\pi^+$, which are fewer, so its three-pion times are shorter
+than in the table:
 
 | correlator | N_ev | stacked | factorized |
 |---|---|---|---|
@@ -226,8 +240,11 @@ does not depend on the time slices is computed once and reused:
 | reading two-/three-hadron operator tables | every operator construction | once per file and operator |
 | decompressing mode triplets | Python loop over all elements | vectorised indexing |
 
-Cached objects are identified by content (file path, modification time and size, and
-all operator parameters), so modified input files are read again. Tensors built from
+Cached objects are identified by the path, modification time and size of their input
+files and by all operator parameters, so input files that are rewritten are read again.
+A file replaced by a different one of the same size and modification time (e.g. copied
+with `cp -p` or `rsync -t`) is not noticed; call `clear_caches()` after such a
+replacement. Tensors built from
 the perambulators and modes are never kept beyond one evaluation. The caches can be
 inspected and controlled:
 
@@ -244,10 +261,14 @@ ptt.set_cache_enabled(False)     # recompute everything for every time pair
 ## Version 1
 
 `version_1/` contains the previous implementation, a flat directory of modules
-(`Source/`) used through star-imports. Scripts written for it run unchanged with the
-current version: `sys.path.append(".../Source")` followed by `from PyTorTractor import *`,
-or `%run ../Source/PyTorTractor.py` in a notebook, provides the same names. Compared
-with version_1, duplicated and unused code was removed, the modules were organised into
+(`Source/`) used through star-imports. Scripts written for it run with the current
+version: `sys.path.append(".../Source")` followed by `from PyTorTractor import *`,
+or `%run ../Source/PyTorTractor.py` in a notebook, provides the same names. One change
+is needed in such scripts: a `TwoHadron` of a K and a Kbar needs `isospin=0` or
+`isospin=1`, and a `ThreeHadron` whose hadrons 1 and 2 are a K and a Kbar listed in both
+orders needs `pair_isospin=0` or `pair_isospin=1` (see [Usage](#usage)); without it the
+operator raises an error. `version_1/` itself is kept unchanged. Compared with
+version_1, duplicated and unused code was removed, the modules were organised into
 the `pytortractor` package and the time-independent work is cached as described above.
 
 ## Testing
@@ -285,7 +306,8 @@ use its internals:
 
 Further tests cover the individual parts: HDF5 layouts and loaders, the $\gamma_5$
 reconstruction of backward perambulators, compressed mode triplets, naming of momenta
-and displacements, operator files and correlator strings, clustering of diagrams, reuse
+and displacements, operator files (including the isospin-dependent sign of K Kbar
+terms) and correlator strings, clustering of diagrams, reuse
 of prepared correlators across time slices, the out-of-memory fallback, and the entry
 points used by scripts written for version_1.
 
@@ -313,7 +335,7 @@ expected failures and turn into errors once a problem is fixed:
 
 ```bash
 pip install -e ".[test]"
-python -m pytest test                   # about 35 s on a laptop CPU: 650 passed, 11 xfailed
+python -m pytest test                   # about 35 s on a laptop CPU: 660 passed, 11 xfailed
 python -m pytest test --engine=stacked  # the same tests with the stacked engine
 python -m pytest test -k nucleon        # a subset
 ```

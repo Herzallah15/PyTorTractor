@@ -165,7 +165,7 @@ class Hadron:
         elif isinstance(other, dict):
             T_Mul = {}
             if not all(i.startswith("combi_") for i in other):
-                raise TypeError("Undefined multiplicaton with a hadron object")
+                raise TypeError("Undefined multiplication with a hadron object")
             for i, comb_y in enumerate(other):
                 hdrns = [self] + other[comb_y]["Hadrons"]
                 FFactor = other[comb_y]["Factor"]

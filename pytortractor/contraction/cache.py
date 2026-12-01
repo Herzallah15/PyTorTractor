@@ -10,10 +10,11 @@ file and on the hadron operators. It is computed once and looked up afterwards.
 ``PLANS``           cluster layouts of the factorized engine, per Wick-diagram file
 ``OPERATOR_TERMS``  elemental terms of single-hadron operators (factorized engine)
 
-Cached objects are identified by content, not by object identity:
+Cached objects are identified by what determines them, not by object identity:
 
 * files by ``(absolute path, modification time, size)``, so a file that is rewritten
-  is read again;
+  is read again; a file replaced by a different one with the same size and
+  modification time is not noticed (``clear_caches()`` drops everything);
 * hadron operators by all quantities that enter their elemental expansion.
 
 Anything that cannot be identified this way is simply computed without caching.
@@ -130,7 +131,7 @@ def cache_info():
 
 
 def file_signature(path):
-    """Identify the content of a file without reading it; ``None`` if that fails."""
+    """``(absolute path, modification time, size)`` of a file; ``None`` if that fails."""
     try:
         status = os.stat(path)
         return (os.path.abspath(path), status.st_mtime_ns, status.st_size)

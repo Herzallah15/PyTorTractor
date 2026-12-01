@@ -20,19 +20,36 @@ from .naming import momentum, momentumMH
 log = get_logger(__name__)
 
 
-def _flavor_specify(strngnss, hdrn_flvr):
-    if strngnss == 1:
-        ff = 1 if hdrn_flvr == "kaon_su" else -1
-        Siwtch = False if hdrn_flvr == "kaon_su" else True
-    elif strngnss == -1:
-        ff = 1 if hdrn_flvr == "antikaon_ds" else -1
-        Siwtch = False if hdrn_flvr == "antikaon_ds" else True
-    elif strngnss == 0:
-        ff = 1
-        Siwtch = False
-    else:
-        raise ValueError("Strangeness can be either 1, -1 or 0")
-    return Siwtch, ff
+# Strangeness of the meson flavours as in the strangeness columns of the operator files:
+# 1 for a K, -1 for a Kbar, 0 for mesons that are eigenstates of G-parity.
+_STRANGENESS = {"kaon_su": 1, "antikaon_ds": -1}
+
+
+def _strangeness(flavor):
+    return _STRANGENESS.get(flavor, 0)
+
+
+def _kkbar_exchange_sign(isospin, operator_path, argument):
+    """Sign of a term that lists the K and the Kbar in the order opposite to the hadrons.
+
+    The isospin in the operator files is deferred: a term multiplies
+    ``c_{z1 z2} M1_{z1} M2_{z2}``, where ``c`` is the isospin function of the two mesons.
+    Bringing a term with the mesons in the opposite order into the order of the hadrons
+    exchanges the isospin labels, and ``c_{z2 z1} = (-1)^(1 - I) c_{z1 z2}`` for the K Kbar
+    pair: the term is subtracted for I = 0 and added for I = 1 (see the README of the
+    meson-meson operator files).
+    """
+    if isospin is None:
+        raise ValueError(
+            f"The operator {operator_path} lists K and Kbar in both orders. The terms with "
+            f"the mesons in the opposite order enter with the sign (-1)^(1-I), where I is the "
+            f"isospin of the K Kbar pair: pass {argument}=0 or {argument}=1."
+        )
+    if isospin == 0:
+        return -1
+    if isospin == 1:
+        return 1
+    raise ValueError(f"The isospin of a K Kbar pair is 0 or 1, got {argument}={isospin!r}")
 
 
 _TABLES = {}
@@ -89,19 +106,29 @@ def _read_operator_table_from_file(file_info_path, operator_path, position):
     return N, Numerical_Coefficients, Hadron_TotalCombi
 
 
-def _meson_pair(hadron1, hadron2, row):
-    """The two mesons of one term of a multi-hadron operator.
+def _meson_pair(hadron1, hadron2, row, isospin, operator_path, argument="isospin"):
+    """The two mesons of one term of a multi-hadron operator and the sign of the term.
 
-    For operators with strangeness the operator file may list the two mesons in
-    the opposite order; in that case their roles are exchanged and the term picks
-    up the sign returned as ``extra_factor``.
+    The strangeness columns of the operator file (1: K, -1: Kbar, 0: other mesons) say
+    which meson each column describes.  A K Kbar operator lists both orders: a term
+    in the order opposite to ``hadron1, hadron2`` is read with the two columns exchanged
+    and gets the sign of ``_kkbar_exchange_sign``.  Any other mismatch between the
+    columns and the flavours of the hadrons is an error.
     """
     H1_Flavor = hadron1.getFlavor()
     H2_Flavor = hadron2.getFlavor()
-    h1_group_Info = _flavor_specify(row[3], H1_Flavor)
-    h2_group_Info = _flavor_specify(row[8], H2_Flavor)
-    extra_factor = _flavor_specify(row[3], H1_Flavor)[1]
-    if (not h1_group_Info[0]) and (not h2_group_Info[0]):
+    expected = (_strangeness(H1_Flavor), _strangeness(H2_Flavor))
+    found = (int(row[3]), int(row[8]))
+    if found == expected:
+        swapped, sign = False, 1
+    elif found == expected[::-1] and set(expected) == {1, -1}:
+        swapped, sign = True, _kkbar_exchange_sign(isospin, operator_path, argument)
+    else:
+        raise ValueError(
+            f"The strangeness columns {found} of a term of {operator_path} do not match the "
+            f"flavours {H1_Flavor}, {H2_Flavor} of the first two hadrons"
+        )
+    if not swapped:
         H1_Momentum = tuple(row[0:3].tolist())
         H1_Group = hadron1.getGroup() + "_" + str(row[4])
         H1_Dis = hadron1.getDisplacement()
@@ -110,7 +137,7 @@ def _meson_pair(hadron1, hadron2, row):
         H2_Group = hadron2.getGroup() + "_" + str(row[9])
         H2_Dis = hadron2.getDisplacement()
         H2_dlen = hadron2.getDlen()
-    elif h1_group_Info[0] and h2_group_Info[0]:
+    else:
         H2_Momentum = tuple(row[0:3].tolist())
         H2_Group = hadron1.getGroup() + "_" + str(row[4])
         H2_Dis = hadron1.getDisplacement()
@@ -119,8 +146,6 @@ def _meson_pair(hadron1, hadron2, row):
         H1_Group = hadron2.getGroup() + "_" + str(row[9])
         H1_Dis = hadron2.getDisplacement()
         H1_dlen = hadron2.getDlen()
-    else:
-        raise ValueError("2Hhadron_Reader failed to extract hadorn combinations")
     hdrn1 = Hadron(
         File_Info_Path=hadron1.getFile_Info_Path(),
         Hadron_Type=hadron1.getHadron_Type(),
@@ -141,10 +166,19 @@ def _meson_pair(hadron1, hadron2, row):
         Displacement=H2_Dis,
         dlen=H2_dlen,
     )
-    return hdrn1, hdrn2, extra_factor
+    return hdrn1, hdrn2, sign
 
 
 class TwoHadron:
+    """Two-hadron operator read from a meson-meson, meson-baryon or baryon-baryon file.
+
+    ``Hadron1`` and ``Hadron2`` give flavour, irrep, displacement and position of the two
+    hadrons; momenta and irrep rows of every term are read from the file.  ``strangeness``
+    (total strangeness) is required for meson-meson operators.  ``isospin`` (0 or 1) is
+    required for K Kbar operators: their files list both orders of K and Kbar, and the
+    sign of the terms in the order opposite to ``Hadron1, Hadron2`` depends on it.
+    """
+
     def __init__(
         self,
         File_Info_Path=None,
@@ -154,6 +188,7 @@ class TwoHadron:
         Hadron2=None,
         OpNum=None,
         strangeness=None,
+        isospin=None,
     ):
         self.File_Info_Path = File_Info_Path
         self.Total_Momentum = Total_Momentum
@@ -161,6 +196,7 @@ class TwoHadron:
         self.Hadron1 = Hadron1
         self.Hadron2 = Hadron2
         self.strangeness = strangeness
+        self.isospin = isospin
         if self.Hadron1.getHadron_Position()[0] != self.Hadron2.getHadron_Position()[0]:
             raise ValueError("Both of the hadrons must be on the same time slice!")
         if self.Hadron1.getHadron_Position()[0] not in [0, 1]:
@@ -278,10 +314,11 @@ class TwoHadron:
             )
             T = {}
             for i in range(self.N):
-                hdrn1, hdrn2, extra_factor = _meson_pair(
-                    self.Hadron1, self.Hadron2, self.Hadron_TotalCombi[i]
+                hdrn1, hdrn2, sign = _meson_pair(
+                    self.Hadron1, self.Hadron2, self.Hadron_TotalCombi[i], self.isospin,
+                    self.two_H_path,
                 )
-                ForFactor = self.Numerical_Coefficients[i] * extra_factor
+                ForFactor = self.Numerical_Coefficients[i] * sign
                 T[f"combi_{i}"] = {"Hadrons": [hdrn1, hdrn2], "Factor": ForFactor}
             self.alIn = T
         else:
@@ -318,7 +355,7 @@ class TwoHadron:
             return T_Mul
         elif isinstance(other, dict):
             if not all(i.startswith("combi_") for i in other):
-                raise TypeError("Undefined multiplicaton with a TwoHadron object")
+                raise TypeError("Undefined multiplication with a TwoHadron object")
             T_Mul = {}
             counter = 0
             for comb_x in self.getallCombi():
@@ -339,6 +376,18 @@ class TwoHadron:
 
 
 class ThreeHadron:
+    """Three-hadron operator (meson-meson-meson or meson-meson-baryon) read from a file.
+
+    ``Hadron1``, ``Hadron2`` and ``Hadron3`` give flavour, irrep, displacement and position
+    of the three hadrons; momenta and irrep rows of every term are read from the file.
+    ``strangeness`` is the total strangeness of the mesons.  ``pair_isospin`` (0 or 1) is
+    required if hadrons 1 and 2 are a K and a Kbar that the file lists in both orders:
+    the terms in the order opposite to ``Hadron1, Hadron2`` enter with the sign
+    ``(-1)^(1 - pair_isospin)``, which assumes that the isospin of the three mesons is
+    built by coupling hadrons 1 and 2 first.  The third meson must keep its position in
+    every term (its strangeness column is checked).
+    """
+
     def __init__(
         self,
         File_Info_Path=None,
@@ -349,6 +398,7 @@ class ThreeHadron:
         Hadron3=None,
         OpNum=None,
         strangeness=None,
+        pair_isospin=None,
     ):
         self.File_Info_Path = File_Info_Path
         self.Total_Momentum = Total_Momentum
@@ -357,6 +407,7 @@ class ThreeHadron:
         self.Hadron2 = Hadron2
         self.Hadron3 = Hadron3
         self.strangeness = strangeness
+        self.pair_isospin = pair_isospin
         pos1 = self.Hadron1.getHadron_Position()[0]
         pos2 = self.Hadron2.getHadron_Position()[0]
         pos3 = self.Hadron3.getHadron_Position()[0]
@@ -387,7 +438,8 @@ class ThreeHadron:
             self.threehadron_type = "meson_meson_meson_operators"
         else:
             raise ValueError(
-                "Unrecognized type of two-hadron operators. You can have MesonBaryon, BaryonBaryon or MesonMeson"
+                "Unrecognized type of three-hadron operator. Hadron1, Hadron2 and Hadron3 can be "
+                "meson, meson, meson or meson, meson, baryon"
             )
         # the two operator files differ only in the column holding the irrep row of hadron 3
         if self.threehadron_type == "meson_meson_baryon_operators":
@@ -397,9 +449,7 @@ class ThreeHadron:
         else:
             raise ValueError(f" Unrecognized type of three-hadron operator {self.threehadron_type}")
         if self.strangeness is None:
-            raise ValueError(
-                "For meson_meson_baryon_operators operators you must specifiy the strangeness!"
-            )
+            raise ValueError("For three-hadron operators you must specify the strangeness!")
         Hierarchy_0 = (
             self.Hadron1.getHadron_Type().split("_")[0]
             + "_"
@@ -427,11 +477,20 @@ class ThreeHadron:
         )
         T = {}
         for i in range(self.N):
-            hdrn1, hdrn2, extra_factor = _meson_pair(
-                self.Hadron1, self.Hadron2, self.Hadron_TotalCombi[i]
+            hdrn1, hdrn2, sign = _meson_pair(
+                self.Hadron1, self.Hadron2, self.Hadron_TotalCombi[i], self.pair_isospin,
+                self.three_H_path, argument="pair_isospin",
             )
-            ForFactor = self.Numerical_Coefficients[i] * extra_factor
+            ForFactor = self.Numerical_Coefficients[i] * sign
             H3_Flavor = self.Hadron3.getFlavor()
+            if self.threehadron_type == "meson_meson_meson_operators":
+                found = int(self.Hadron_TotalCombi[i][13])
+                if found != _strangeness(H3_Flavor):
+                    raise ValueError(
+                        f"The strangeness column {found} of meson 3 in a term of "
+                        f"{self.three_H_path} does not match the flavour {H3_Flavor} of Hadron3; "
+                        "terms that move a kaon to or from the third position are not supported"
+                    )
             H3_Momentum = tuple(self.Hadron_TotalCombi[i][10:13].tolist())
             H3_Dis = self.Hadron3.getDisplacement()
             H3_Group = (
@@ -482,7 +541,7 @@ class ThreeHadron:
             return T_Mul
         elif isinstance(other, dict):
             if not all(i.startswith("combi_") for i in other):
-                raise TypeError("Undefined multiplicaton with a TwoHadron object")
+                raise TypeError("Undefined multiplication with a ThreeHadron object")
             T_Mul = {}
             counter = 0
             for comb_x in self.getallCombi():

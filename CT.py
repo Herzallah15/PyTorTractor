@@ -110,7 +110,7 @@ for i, sink_op in enumerate(Cor_List):
 '''
 
 complex128 = True
-device = get_best_device(use_gpu=True, cplx128=complex128)
+device = get_best_device(use_gpu=True, cplx128=complex128, verbose=True)
 
 cnfigs = list(range(4, 185, 10))
 source_times = range(127)
@@ -167,7 +167,7 @@ O2_2 = lambda position1, position2: TwoHadron(File_Info_Path = twomOp, Total_Mom
 #{isotriplet_kaon_kaonC T1up_1 P=[0, 0, 0] S=0_+00_A2_-00_A2_0 A2 SS_1 A2 SS_1}
 O4 = lambda position1, position2: TwoHadron(File_Info_Path = twomOp, Total_Momentum = (0,0,0), LGIrrep = 'T1up_1',
                Hadron1 = kAon(position1, (1, 0, 0), 'A2', 'SS_1'),
-               Hadron2 = kAonC(position2, (-1, 0, 0), 'A2', 'SS_1'), OpNum = 0, strangeness = 0)
+               Hadron2 = kAonC(position2, (-1, 0, 0), 'A2', 'SS_1'), OpNum = 0, strangeness = 0, isospin = 1)
 
 all_in_one = [O1_1, O1_2, O2_1, O2_2, O4]
 

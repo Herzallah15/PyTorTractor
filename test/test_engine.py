@@ -164,7 +164,7 @@ def test_reuse_of_clusters_does_not_change_the_result(toy, wick, three_pion_oper
 
 
 def test_relabelled_hadrons_give_the_same_correlator(toy, wick):
-    """Exchanging the hadron numbers of equal operators on one time slice changes nothing."""
+    """Exchanging the positions of the two hadrons on each time slice gives the same correlator."""
     op = twoHO(rep=(1, 1), I=2, I3=2, A=Pion, B=Pion)
     path = wick("pipi_I2", (1, op), (0, bar(op)))
     rng = np.random.default_rng(2)

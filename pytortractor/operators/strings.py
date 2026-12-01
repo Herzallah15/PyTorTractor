@@ -59,6 +59,10 @@ def is_meson(string):
     return string in ["pion", "eta", "sigma", "phi", "kaon", "kbar"]
 
 
+# isospin of a two-hadron operator from the first part of its name, e.g. isosinglet_kaon_kbar
+isospin_labels = {"isosinglet": 0, "isodoublet": 0.5, "isotriplet": 1, "isoquartet": 1.5, "isoquintet": 2}
+
+
 def O_path_finder(name_hadron, position):
     # if position[0] == 2:
     #    return '../Hadron_Info/current_operators.h5', 'meson_operators'
@@ -151,6 +155,7 @@ def OneTDecomposer(
             Hadron2=Hadron2,
             OpNum=OpNum,
             strangeness=strangeness,
+            isospin=isospin_labels.get(split_2[0]),
         )
     else:
         raise ValueError("Generalize the string-method to three Hadrons")

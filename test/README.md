@@ -29,7 +29,7 @@ production files and read back with the loaders of the package.
 |---|---|
 | `test_loaders.py` | HDF5 layouts, gamma_5 reconstruction, doublet/triplet identities, compressed triplets |
 | `test_naming.py` | momentum and displacement labels, index letters |
-| `test_operators.py` | single- and multi-hadron operators, operator files, correlator strings |
+| `test_operators.py` | single- and multi-hadron operators, operator files (with the sign of K Kbar terms), correlator strings |
 | `test_wick.py` | operator algebra, Wick contraction, isospin tables, diagram files |
 | `test_clustering.py` | connected pieces of diagrams and their merging |
 | `test_engine.py` | factorized engine: agreement with the stacked engine, three-hadron correlators (also with multi-term operators), every form of the hadron tensors, sequences of time slices, reuse of clusters, caches, options, out-of-memory fallback |

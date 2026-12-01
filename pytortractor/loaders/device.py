@@ -8,8 +8,10 @@ import torch
 
 
 def get_best_device(
-    use_gpu: bool = True, device_id: Optional[int] = None, verbose: bool = True, cplx128=True
+    use_gpu: bool = True, device_id: Optional[int] = None, verbose: bool = False, cplx128=True
 ) -> torch.device:
+    """The torch device to use: CUDA if available, else Apple MPS (only without complex128),
+    else the CPU.  ``verbose=True`` prints which device was chosen and why."""
     if not use_gpu:
         device = torch.device("cpu")
         if verbose:
@@ -49,8 +51,7 @@ def get_best_device(
                     print(f"System: {platform.machine()}")
                 return device
         except Exception as e:
-            if verbose:
-                warnings.warn(f"MPS available but not functional: {e}. Falling back to CPU.")
+            warnings.warn(f"MPS available but not functional: {e}. Falling back to CPU.")
     device = torch.device("cpu")
     if verbose:
         print(f"Using CPU")
