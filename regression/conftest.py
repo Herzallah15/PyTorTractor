@@ -8,6 +8,10 @@ is skipped, and the skip message names the files.
 relative to the working directory.  Each test therefore runs from a temporary folder
 whose parent contains ``Hadron_Info/`` with links to the operator files in the data
 folder; the package itself is used unchanged.
+
+Options: ``--engine=stacked`` runs the tests with the stacked contraction engine instead
+of the default one; ``--tolerance-report`` lists the comparisons that come closest to
+their tolerance.
 """
 
 import os
@@ -15,10 +19,46 @@ import sys
 
 import pytest
 
-from regression_support import DEVICE, OPERATOR_FILES, REPO_ROOT, data_path, quiet, require
+from regression_support import DATA_DIR, DEVICE, OPERATOR_FILES, REPO_ROOT, data_path, quiet, require
 
 if REPO_ROOT not in sys.path:
     sys.path.insert(0, REPO_ROOT)
+
+
+def pytest_addoption(parser):
+    try:
+        parser.addoption("--engine", choices=("factorized", "stacked"), default=None,
+                         help="contraction engine of PyCorrTorch (default: the package default, 'factorized')")
+    except ValueError:
+        # already added by test/conftest.py: pytest was started in the repository root
+        pass
+    parser.addoption("--tolerance-report", action="store_true", default=False,
+                     help="list the comparisons that use the largest fraction of their tolerance")
+
+
+def pytest_configure(config):
+    engine = config.getoption("--engine", default=None)
+    if engine is not None:
+        import pytortractor
+
+        pytortractor.set_default_engine(engine)
+
+
+def pytest_report_header(config):
+    import pytortractor
+
+    return (f"pytortractor {pytortractor.__version__}, default contraction engine: "
+            f"{pytortractor.get_default_engine()}, data: {DATA_DIR}, device: {DEVICE}")
+
+
+def pytest_terminal_summary(terminalreporter, exitstatus, config):
+    if not config.getoption("--tolerance-report", default=False):
+        return
+    from regression_support import TOLERANCE_USAGE
+
+    terminalreporter.section("tolerance used (|difference| / allowed difference, largest first)")
+    for usage, name in sorted(TOLERANCE_USAGE, reverse=True)[:15]:
+        terminalreporter.write_line(f"{100 * usage:7.1f} %  {name}")
 
 
 @pytest.fixture(scope="session")

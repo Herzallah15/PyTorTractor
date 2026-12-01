@@ -1,13 +1,17 @@
 """Reading and writing of Wick-contraction results (HDF5)."""
 
 import os
+import warnings
 from datetime import datetime
 
 import h5py
 import numpy as np
 
+from ..logs import get_logger
 from .contraction import OpTimeSlice
 from .hadrons import h2, h3, h4, hdrn, mh2, mh3, mh4, mhdrn
+
+log = get_logger(__name__)
 
 
 def flavor_specifier(flavor):
@@ -50,8 +54,8 @@ def writeresults(dgrms_list, *operators, path=None):
         operators = (path,) + operators
         path = path_T
     if path is not None and (path.split(".")[-1] not in ["hdf5", "h5"]):
-        print("Error in File name")
-        print(f"File name is changed to: {path_T}")
+        warnings.warn(f"The file name {path!r} does not end in .hdf5 or .h5; the results are saved to "
+                      f"{path_T} instead", stacklevel=2)
         path = path_T
     if any(not isinstance(operator, OpTimeSlice) for operator in operators):
         raise TypeError(
@@ -64,12 +68,12 @@ def writeresults(dgrms_list, *operators, path=None):
         O = Operator.hdrn_state
         t = Operator.tm
         if t not in [0, 1, 2, 3]:
-            print("For the writer method, operators must be defined on a time slice.")
-            print(
-                "The time must be one either: 0 (src) or 1 (snk) or 2 (current1) or 3 (current3)."
-            )
-            print(
-                "The results of the diagram (in list form) will be saved without any information about the participating hadrons."
+            warnings.warn(
+                "For the writer method, operators must be defined on a time slice. The time must be "
+                "one either: 0 (src) or 1 (snk) or 2 (current1) or 3 (current3). The results of the "
+                "diagram (in list form) will be saved without any information about the participating "
+                "hadrons.",
+                stacklevel=2,
             )
             saving_layer = False
             break
@@ -131,7 +135,7 @@ def writeresults(dgrms_list, *operators, path=None):
             diagram_group.create_dataset(
                 "Factor", data=factor
             )  # ([])->file['Results']['Diagram_0']['Factor'][()]
-    print("Results saved successfully")
+    log.info("Results saved successfully")
 
 
 def merge_hdf5_files(output_path=None, input_paths=None):
@@ -171,4 +175,4 @@ def merge_hdf5_files(output_path=None, input_paths=None):
                 # Recursively copy all items from source root to new group
                 copy_structure(source_file, group)
 
-    print(f"Successfully merged {len(input_paths)} files into {output_path}")
+    log.info(f"Successfully merged {len(input_paths)} files into {output_path}")

@@ -2,7 +2,8 @@
 
 ```bash
 pip install -e ".[test]"   # matplotlib, pytest, sympy
-python -m pytest test        # from the repository root, about 15 s on a laptop CPU
+python -m pytest test                    # from the repository root, about 35 s on a laptop CPU
+python -m pytest test --engine=stacked   # all tests with the stacked contraction engine
 ```
 
 The tests need no external data: all perambulators, mode doublets/triplets and
@@ -31,8 +32,9 @@ production files and read back with the loaders of the package.
 | `test_operators.py` | single- and multi-hadron operators, operator files, correlator strings |
 | `test_wick.py` | operator algebra, Wick contraction, isospin tables, diagram files |
 | `test_clustering.py` | connected pieces of diagrams and their merging |
-| `test_cache.py` | reuse of clustered diagrams and prepared correlators |
-| `test_contraction_internals.py` | contraction paths, cluster plans, out-of-memory fallback |
+| `test_engine.py` | factorized engine: agreement with the stacked engine, three-hadron correlators (also with multi-term operators), every form of the hadron tensors, sequences of time slices, reuse of clusters, caches, options, out-of-memory fallback |
+| `test_cache.py` | reuse of clustered diagrams, prepared correlators and cluster layouts |
+| `test_contraction_internals.py` | stacked engine: contraction paths, cluster plans, out-of-memory fallback |
 | `test_legacy.py` | scripts written for version_1 (`Source/` modules) |
 | `test_known_issues.py` | known problems, marked `xfail(strict=True)` |
 
@@ -41,3 +43,7 @@ the problem is fixed, as a reminder to remove the marker.
 
 `toy.py` holds the toy data and toy operators, `reference.py` the reference
 calculations, `helpers.py` the call into `PyCorrTorch`.
+
+Tests that do not choose a contraction engine use the default one (`factorized`);
+`--engine=stacked` switches them to the stacked engine. Tests of engine-specific
+behaviour pass `engine=...` explicitly.

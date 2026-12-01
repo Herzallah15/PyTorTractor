@@ -5,6 +5,11 @@ expensive bookkeeping, i.e. reading and clustering the Wick diagrams and expandi
 hadron operators into their elemental spin structures, only depends on the Wick-diagram
 file and on the hadron operators. It is computed once and looked up afterwards.
 
+``CLUSTERS``        clustered Wick diagrams (both engines)
+``SETUPS``          prepared correlators of the stacked engine
+``PLANS``           cluster layouts of the factorized engine, per Wick-diagram file
+``OPERATOR_TERMS``  elemental terms of single-hadron operators (factorized engine)
+
 Cached objects are identified by content, not by object identity:
 
 * files by ``(absolute path, modification time, size)``, so a file that is rewritten
@@ -21,7 +26,7 @@ import numpy as np
 
 from ..clustering.extractor import cluster_extractor
 from ..operators import multi_hadron
-from .paths import DEFAULT_PATHS, SEARCHED_PATHS, clear_path_cache
+from .paths import DEFAULT_PATHS, FACTORIZED_PATHS, SEARCHED_PATHS, clear_path_cache
 
 
 class LRUCache:
@@ -63,35 +68,48 @@ CLUSTERS = LRUCache(maxsize=64)
 # prepared correlators, one entry per (file, sub-path, hadron operators).  A two-hadron
 # operator contributes one entry per term, so a correlator matrix needs a few hundred.
 SETUPS = LRUCache(maxsize=2048)
+# factorized engine: cluster layouts per (file, sub-path), elemental terms per operator
+PLANS = LRUCache(maxsize=64)
+OPERATOR_TERMS = LRUCache(maxsize=4096)
 
 _enabled = True
 
 
 def set_cache_enabled(enabled):
-    """Switch the reuse of clustered diagrams and prepared correlators on or off."""
+    """Switch the reuse of clustered diagrams, prepared correlators, cluster layouts and
+    operator terms on or off (contraction paths are always reused)."""
     global _enabled
     _enabled = bool(enabled)
     if not _enabled:
         CLUSTERS.clear()
         SETUPS.clear()
+        PLANS.clear()
+        OPERATOR_TERMS.clear()
 
 
 def cache_enabled():
     return _enabled
 
 
-def set_cache_size(setups=None, clusters=None):
-    """Change how many prepared correlators / clustered diagram files are kept."""
+def set_cache_size(setups=None, clusters=None, plans=None, operator_terms=None):
+    """Change how many prepared correlators, clustered diagram files, cluster layouts and
+    operator expansions are kept."""
     if setups is not None:
         SETUPS.maxsize = int(setups)
     if clusters is not None:
         CLUSTERS.maxsize = int(clusters)
+    if plans is not None:
+        PLANS.maxsize = int(plans)
+    if operator_terms is not None:
+        OPERATOR_TERMS.maxsize = int(operator_terms)
 
 
 def clear_caches():
     """Drop all cached diagrams, prepared correlators, operator tables and contraction paths."""
     CLUSTERS.clear()
     SETUPS.clear()
+    PLANS.clear()
+    OPERATOR_TERMS.clear()
     multi_hadron._TABLES.clear()
     clear_path_cache()
 
@@ -104,6 +122,10 @@ def cache_info():
         "operator_tables": {"entries": len(multi_hadron._TABLES)},
         "default_paths": {"entries": len(DEFAULT_PATHS)},
         "searched_paths": {"entries": len(SEARCHED_PATHS)},
+        "plans": {"entries": len(PLANS), "hits": PLANS.hits, "misses": PLANS.misses},
+        "operator_terms": {"entries": len(OPERATOR_TERMS), "hits": OPERATOR_TERMS.hits,
+                           "misses": OPERATOR_TERMS.misses},
+        "factorized_paths": {"entries": len(FACTORIZED_PATHS)},
     }
 
 

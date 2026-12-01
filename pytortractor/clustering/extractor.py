@@ -3,7 +3,10 @@
 import h5py
 import numpy as np
 
+from ..logs import get_logger
 from .topology import Diagram, Diagram_Container, Perambulator
+
+log = get_logger(__name__)
 
 
 def Perambulator_Flavor(flavor):
@@ -52,7 +55,5 @@ def cluster_extractor(Path_Diagrams=None, Sub_Path=None):
             )
     all_results_unclustered = Diagram_Container(organized_diagrams)
     all_results_clusterd = all_results_unclustered.do_clustering()
-    print(
-        f"Diagrams have been successfully clustered! There are {len(all_results_clusterd)} clusters"
-    )
+    log.info(f"Diagrams have been successfully clustered! There are {len(all_results_clusterd)} clusters")
     return all_results_clusterd, numerical_factors_of_diagrams

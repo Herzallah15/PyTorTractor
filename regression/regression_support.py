@@ -32,6 +32,9 @@ OPERATOR_FILES = (
 # be met by bit-identical floating-point arithmetic.
 ROUNDING = 8 * np.finfo(float).eps
 
+# Largest |difference| / allowed difference of every comparison, for --tolerance-report.
+TOLERANCE_USAGE = []
+
 
 def data_path(name):
     return os.path.join(DATA_DIR, name)
@@ -75,12 +78,15 @@ def assert_matches(name, values, reference, tolerance, times=None):
     assert len(values) == len(reference), f"{name}: {len(values)} values, {len(reference)} references"
     times = range(len(values)) if times is None else times
     failures = []
+    usage = 0.0
     for t, value, ref in zip(times, values, reference):
         value, ref = complex(value), complex(ref)
         allowed = tolerance + ROUNDING * abs(ref)
         diff = value - ref
+        usage = max(usage, abs(diff.real) / allowed, abs(diff.imag) / allowed)
         if abs(diff.real) > allowed or abs(diff.imag) > allowed:
             failures.append(f"  t={t}: got {value!r}, expected {ref!r}, difference {diff!r}")
+    TOLERANCE_USAGE.append((usage, name))
     if failures:
         pytest.fail(
             f"{name}: {len(failures)} of {len(values)} values differ "

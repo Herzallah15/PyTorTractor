@@ -18,6 +18,8 @@ the flat namespace used by scripts written for version_1.
 
 from .contraction.cache import cache_info, clear_caches, set_cache_enabled, set_cache_size
 from .contraction.correlator import PyCorrTorch
+from .contraction.settings import get_default_engine, set_default_engine
+from .logs import set_verbose
 from .contraction.helpers import combine_all
 from .contraction.single import PyCorrTorch_SingleCor
 from .loaders.device import get_best_device
@@ -47,7 +49,7 @@ from .wick.states import (
     twoHO,
 )
 
-__version__ = "2.0.0"
+__version__ = "2.1.0"
 
 __all__ = [
     "Delta",
@@ -79,9 +81,12 @@ __all__ = [
     "clear_caches",
     "combine_all",
     "get_best_device",
+    "get_default_engine",
     "merge_hdf5_files",
     "set_cache_enabled",
     "set_cache_size",
+    "set_default_engine",
+    "set_verbose",
     "sigma",
     "twoHO",
     "writeresults",

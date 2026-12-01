@@ -20,6 +20,8 @@ be written down the way they appear on paper, e.g.
 ``(Kaon(1/2) * Pion(0) - 2**0.5 * Kaon(-1/2) * Pion(1)) / 3**0.5``.
 """
 
+import warnings
+
 
 # a class to generate quarks that remember from  which  hadron  they   are
 # ff =           the numerical factor, with which the hadron is multiplied
@@ -278,9 +280,11 @@ def barOH(hdrn_state):
     qrks = hdrn_state.gqrks()
 
     if hdrn_state.ghdrn_t()[-1] == "B":
-        print("You are taking the bar of a hadron already in bar!\n")
-        print("Notice that quark positions in a bar-bar hadron follow the order")
-        print("of the flavor structure in the bar hadron.")
+        warnings.warn(
+            "You are taking the bar of a hadron already in bar! Notice that quark positions in a "
+            "bar-bar hadron follow the order of the flavor structure in the bar hadron.",
+            stacklevel=3,
+        )
         hdrn_t = hdrn_state.ghdrn_t()[:-1]
     else:
         hdrn_t = hdrn_state.ghdrn_t() + "B"

@@ -2,7 +2,7 @@
 
 Finding a good pairwise contraction order is expensive compared to a small tensor
 contraction, and the same einsum expressions come back for every pair of time slices.
-The paths are therefore kept in two process-wide caches:
+The paths are therefore kept in three process-wide caches:
 
 ``DEFAULT_PATHS``
     paths chosen by opt_einsum's default optimiser. The key is the exact expression
@@ -13,12 +13,32 @@ The paths are therefore kept in two process-wide caches:
     paths found by the randomised search that is used for large contractions.
     Expressions that differ only in the naming of their indices share one entry
     (see ``NormalizePattern``).
+
+``FACTORIZED_PATHS``
+    paths of the factorized engine (``factorized.py``), with their estimated cost, by
+    normalized expression and operand shapes.  At most ``FACTORIZED_PATHS.maxsize``
+    entries are kept; beyond that the oldest ones are dropped (and found again if needed).
 """
 
 import opt_einsum as oe
 
+
+class BoundedDict(dict):
+    """A dictionary that drops its oldest entries when it holds more than ``maxsize``."""
+
+    def __init__(self, maxsize):
+        super().__init__()
+        self.maxsize = int(maxsize)
+
+    def __setitem__(self, key, value):
+        super().__setitem__(key, value)
+        while len(self) > self.maxsize:
+            del self[next(iter(self))]
+
+
 DEFAULT_PATHS = {}
 SEARCHED_PATHS = {}
+FACTORIZED_PATHS = BoundedDict(maxsize=20000)
 
 
 def NormalizePattern(Mode_Indices, Ps_In, Ps_Out):
@@ -60,3 +80,4 @@ def clear_path_cache():
     """Forget all cached contraction paths."""
     DEFAULT_PATHS.clear()
     SEARCHED_PATHS.clear()
+    FACTORIZED_PATHS.clear()

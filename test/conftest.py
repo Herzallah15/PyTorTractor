@@ -18,6 +18,30 @@ import pytest  # noqa: E402
 from toy import ToyData, write_wick_file  # noqa: E402
 
 
+def pytest_addoption(parser):
+    try:
+        parser.addoption("--engine", choices=("factorized", "stacked"), default=None,
+                         help="contraction engine of PyCorrTorch for all tests that do not choose one themselves "
+                              "(default: the package default, 'factorized')")
+    except ValueError:
+        # already added by regression/conftest.py: pytest was started in the repository root
+        pass
+
+
+def pytest_configure(config):
+    engine = config.getoption("--engine", default=None)
+    if engine is not None:
+        import pytortractor
+
+        pytortractor.set_default_engine(engine)
+
+
+def pytest_report_header(config):
+    import pytortractor
+
+    return f"pytortractor {pytortractor.__version__}, default contraction engine: {pytortractor.get_default_engine()}"
+
+
 @pytest.fixture(scope="session")
 def toy(tmp_path_factory):
     """Toy perambulators, modes and sparse grids, written to disk and loaded."""
