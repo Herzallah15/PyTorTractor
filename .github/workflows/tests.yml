@@ -32,3 +32,5 @@ jobs:
         run: python -m pytest test -q
       - name: Tests on toy data, stacked engine
         run: python -m pytest test -q --engine=stacked
+      - name: Wick contractions against all reference results
+        run: python test/make_wick_reference.py compare
