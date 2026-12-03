@@ -1,0 +1,6267 @@
+{
+ "format": 1,
+ "cases": {
+  "1h_pi+": {
+   "tier": 1,
+   "description": "t=1: Pion(1) | t=0: bar(Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_pi+.hdf5",
+   "status": "ok",
+   "seconds": 8.162495214492083e-05,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:10:43",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_pi0": {
+   "tier": 1,
+   "description": "t=1: Pion(0) | t=0: bar(Pion(0))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(0)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_pi0.hdf5",
+   "status": "ok",
+   "seconds": 0.00021670799469575286,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:10:44",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_pi-": {
+   "tier": 1,
+   "description": "t=1: Pion(-1) | t=0: bar(Pion(-1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(-1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(-1)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_pi-.hdf5",
+   "status": "ok",
+   "seconds": 8.237495785579085e-05,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:10:45",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_K+": {
+   "tier": 1,
+   "description": "t=1: Kaon(1/2) | t=0: bar(Kaon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Kaon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Kaon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_K+.hdf5",
+   "status": "ok",
+   "seconds": 8.1458012573421e-05,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:10:45",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_K0": {
+   "tier": 1,
+   "description": "t=1: Kaon(-1/2) | t=0: bar(Kaon(-1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Kaon(-1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Kaon(-1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_K0.hdf5",
+   "status": "ok",
+   "seconds": 8.158298442140222e-05,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:10:46",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_Kbar0": {
+   "tier": 1,
+   "description": "t=1: KaonC(1/2) | t=0: bar(KaonC(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "KaonC(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "KaonC(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_Kbar0.hdf5",
+   "status": "ok",
+   "seconds": 8.637498831376433e-05,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:10:47",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_K-": {
+   "tier": 1,
+   "description": "t=1: KaonC(-1/2) | t=0: bar(KaonC(-1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "KaonC(-1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "KaonC(-1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_K-.hdf5",
+   "status": "ok",
+   "seconds": 8.512497879564762e-05,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:10:48",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_eta": {
+   "tier": 1,
+   "description": "t=1: Eta() | t=0: bar(Eta())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Eta()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Eta()"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_eta.hdf5",
+   "status": "ok",
+   "seconds": 0.0003002909943461418,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:10:49",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_phi": {
+   "tier": 1,
+   "description": "t=1: Phi() | t=0: bar(Phi())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Phi()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Phi()"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_phi.hdf5",
+   "status": "ok",
+   "seconds": 9.754096390679479e-05,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:10:50",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_sigma": {
+   "tier": 1,
+   "description": "t=1: sigma(0) | t=0: bar(sigma(0))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "sigma(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "sigma(0)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_sigma.hdf5",
+   "status": "ok",
+   "seconds": 0.0002298750332556665,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:10:51",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_D_up": {
+   "tier": 1,
+   "description": "t=1: DMeson(1/2) | t=0: bar(DMeson(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "DMeson(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "DMeson(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_D_up.hdf5",
+   "status": "ok",
+   "seconds": 7.999996887519956e-05,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:10:52",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_D_down": {
+   "tier": 1,
+   "description": "t=1: DMeson(-1/2) | t=0: bar(DMeson(-1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "DMeson(-1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "DMeson(-1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_D_down.hdf5",
+   "status": "ok",
+   "seconds": 0.0001033750013448298,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:10:52",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_Dc_up": {
+   "tier": 1,
+   "description": "t=1: DMesonC(1/2) | t=0: bar(DMesonC(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "DMesonC(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "DMesonC(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_Dc_up.hdf5",
+   "status": "ok",
+   "seconds": 8.166697807610035e-05,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:10:53",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_Dc_down": {
+   "tier": 1,
+   "description": "t=1: DMesonC(-1/2) | t=0: bar(DMesonC(-1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "DMesonC(-1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "DMesonC(-1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_Dc_down.hdf5",
+   "status": "ok",
+   "seconds": 8.512497879564762e-05,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:10:54",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_p": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) | t=0: bar(Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_p.hdf5",
+   "status": "ok",
+   "seconds": 0.0001574999769218266,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:10:55",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_n": {
+   "tier": 1,
+   "description": "t=1: Nucleon(-1/2) | t=0: bar(Nucleon(-1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(-1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(-1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_n.hdf5",
+   "status": "ok",
+   "seconds": 0.00015908305067569017,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:10:56",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_Delta++": {
+   "tier": 1,
+   "description": "t=1: Delta(3/2) | t=0: bar(Delta(3/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Delta(3/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Delta(3/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_Delta++.hdf5",
+   "status": "ok",
+   "seconds": 0.0008141250000335276,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:10:57",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_Delta+": {
+   "tier": 1,
+   "description": "t=1: Delta(1/2) | t=0: bar(Delta(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Delta(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Delta(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_Delta+.hdf5",
+   "status": "ok",
+   "seconds": 0.00017162499716505408,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:10:58",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_Delta0": {
+   "tier": 1,
+   "description": "t=1: Delta(-1/2) | t=0: bar(Delta(-1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Delta(-1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Delta(-1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_Delta0.hdf5",
+   "status": "ok",
+   "seconds": 0.00020683399634435773,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:10:58",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_Delta-": {
+   "tier": 1,
+   "description": "t=1: Delta(-3/2) | t=0: bar(Delta(-3/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Delta(-3/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Delta(-3/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_Delta-.hdf5",
+   "status": "ok",
+   "seconds": 0.0008276660228148103,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:10:59",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_Sigma+": {
+   "tier": 1,
+   "description": "t=1: Sigma(1) | t=0: bar(Sigma(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Sigma(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Sigma(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_Sigma+.hdf5",
+   "status": "ok",
+   "seconds": 0.00015958398580551147,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:11:00",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_Sigma0": {
+   "tier": 1,
+   "description": "t=1: Sigma(0) | t=0: bar(Sigma(0))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Sigma(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Sigma(0)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_Sigma0.hdf5",
+   "status": "ok",
+   "seconds": 0.00011654203990474343,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:11:01",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_Sigma-": {
+   "tier": 1,
+   "description": "t=1: Sigma(-1) | t=0: bar(Sigma(-1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Sigma(-1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Sigma(-1)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_Sigma-.hdf5",
+   "status": "ok",
+   "seconds": 0.00016945897368714213,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:11:02",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_Xi0": {
+   "tier": 1,
+   "description": "t=1: Xi(1/2) | t=0: bar(Xi(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Xi(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Xi(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_Xi0.hdf5",
+   "status": "ok",
+   "seconds": 0.00016666698502376676,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:11:03",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_Xi-": {
+   "tier": 1,
+   "description": "t=1: Xi(-1/2) | t=0: bar(Xi(-1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Xi(-1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Xi(-1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_Xi-.hdf5",
+   "status": "ok",
+   "seconds": 0.0001627500168979168,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:11:04",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_Lambda": {
+   "tier": 1,
+   "description": "t=1: Lambda() | t=0: bar(Lambda())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Lambda()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Lambda()"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_Lambda.hdf5",
+   "status": "ok",
+   "seconds": 0.0001135829952545464,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:11:05",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_Omega": {
+   "tier": 1,
+   "description": "t=1: Omega() | t=0: bar(Omega())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Omega()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Omega()"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_Omega.hdf5",
+   "status": "ok",
+   "seconds": 0.0008597919950261712,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:11:06",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_eta__sigma": {
+   "tier": 1,
+   "description": "t=1: Eta() | t=0: bar(sigma(0))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Eta()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "sigma(0)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_eta__sigma.hdf5",
+   "status": "ok",
+   "seconds": 0.00022733304649591446,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:11:07",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_phi__eta": {
+   "tier": 1,
+   "description": "t=1: Phi() | t=0: bar(Eta())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Phi()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Eta()"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_phi__eta.hdf5",
+   "status": "ok",
+   "seconds": 0.00012941600289195776,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:11:08",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_sigma__phi": {
+   "tier": 1,
+   "description": "t=1: sigma(0) | t=0: bar(Phi())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "sigma(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Phi()"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_sigma__phi.hdf5",
+   "status": "ok",
+   "seconds": 0.00013304100139066577,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:11:09",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_Sigma0__Lambda": {
+   "tier": 1,
+   "description": "t=1: Sigma(0) | t=0: bar(Lambda())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Sigma(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Lambda()"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_Sigma0__Lambda.hdf5",
+   "status": "ok",
+   "seconds": 0.00011708401143550873,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:11:09",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_Lambda__Sigma0": {
+   "tier": 1,
+   "description": "t=1: Lambda() | t=0: bar(Sigma(0))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Lambda()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Sigma(0)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_Lambda__Sigma0.hdf5",
+   "status": "ok",
+   "seconds": 0.00011491699842736125,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:11:10",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h_Delta+__p": {
+   "tier": 1,
+   "description": "t=1: Delta(1/2) | t=0: bar(Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Delta(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h_Delta+__p.hdf5",
+   "status": "ok",
+   "seconds": 0.00016554200556129217,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:11:11",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_pi+pi+": {
+   "tier": 1,
+   "description": "t=1: Pion(1) * Pion(1) | t=0: bar(Pion(1) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_pi+pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.00015199999324977398,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:11:12",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_pi+pi0": {
+   "tier": 1,
+   "description": "t=1: Pion(1) * Pion(0) | t=0: bar(Pion(1) * Pion(0))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(0)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_pi+pi0.hdf5",
+   "status": "ok",
+   "seconds": 0.0015915000112727284,
+   "diagrams": 7,
+   "topologies": 7,
+   "generated": "2026-12-02T19:11:13",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_pi0pi0": {
+   "tier": 1,
+   "description": "t=1: Pion(0) * Pion(0) | t=0: bar(Pion(0) * Pion(0))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(0)",
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(0)",
+      "Pion(0)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_pi0pi0.hdf5",
+   "status": "ok",
+   "seconds": 0.023743958969134837,
+   "diagrams": 9,
+   "topologies": 9,
+   "generated": "2026-12-02T19:11:14",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_pi+pi-": {
+   "tier": 1,
+   "description": "t=1: Pion(1) * Pion(-1) | t=0: bar(Pion(1) * Pion(-1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(-1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(-1)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_pi+pi-.hdf5",
+   "status": "ok",
+   "seconds": 0.00015358295058831573,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:11:15",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_K+K+": {
+   "tier": 1,
+   "description": "t=1: Kaon(1/2) * Kaon(1/2) | t=0: bar(Kaon(1/2) * Kaon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Kaon(1/2)",
+      "Kaon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Kaon(1/2)",
+      "Kaon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_K+K+.hdf5",
+   "status": "ok",
+   "seconds": 0.0001504159881733358,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:11:16",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_K+K0": {
+   "tier": 1,
+   "description": "t=1: Kaon(1/2) * Kaon(-1/2) | t=0: bar(Kaon(1/2) * Kaon(-1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Kaon(1/2)",
+      "Kaon(-1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Kaon(1/2)",
+      "Kaon(-1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_K+K0.hdf5",
+   "status": "ok",
+   "seconds": 0.00013200001558288932,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:11:17",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_K+K-": {
+   "tier": 1,
+   "description": "t=1: Kaon(1/2) * KaonC(-1/2) | t=0: bar(Kaon(1/2) * KaonC(-1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Kaon(1/2)",
+      "KaonC(-1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Kaon(1/2)",
+      "KaonC(-1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_K+K-.hdf5",
+   "status": "ok",
+   "seconds": 0.00014937500236555934,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:11:18",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_pi+K+": {
+   "tier": 1,
+   "description": "t=1: Pion(1) * Kaon(1/2) | t=0: bar(Pion(1) * Kaon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)",
+      "Kaon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)",
+      "Kaon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_pi+K+.hdf5",
+   "status": "ok",
+   "seconds": 0.00013637496158480644,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:11:18",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_K+pi+": {
+   "tier": 1,
+   "description": "t=1: Kaon(1/2) * Pion(1) | t=0: bar(Kaon(1/2) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Kaon(1/2)",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Kaon(1/2)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_K+pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.00013637496158480644,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:11:19",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_pi+Kbar0": {
+   "tier": 1,
+   "description": "t=1: Pion(1) * KaonC(1/2) | t=0: bar(Pion(1) * KaonC(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)",
+      "KaonC(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)",
+      "KaonC(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_pi+Kbar0.hdf5",
+   "status": "ok",
+   "seconds": 0.00013879203470423818,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:11:20",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_eta_pi+": {
+   "tier": 1,
+   "description": "t=1: Eta() * Pion(1) | t=0: bar(Eta() * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Eta()",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Eta()",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_eta_pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.001572375011164695,
+   "diagrams": 12,
+   "topologies": 12,
+   "generated": "2026-12-02T19:11:21",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_phi_pi+": {
+   "tier": 1,
+   "description": "t=1: Phi() * Pion(1) | t=0: bar(Phi() * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Phi()",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Phi()",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_phi_pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.0001372080296278,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:11:22",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_phi_phi": {
+   "tier": 1,
+   "description": "t=1: Phi() * Phi() | t=0: bar(Phi() * Phi())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Phi()",
+      "Phi()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Phi()",
+      "Phi()"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_phi_phi.hdf5",
+   "status": "ok",
+   "seconds": 0.00628345797304064,
+   "diagrams": 24,
+   "topologies": 24,
+   "generated": "2026-12-02T19:11:23",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_eta_eta": {
+   "tier": 1,
+   "description": "t=1: Eta() * Eta() | t=0: bar(Eta() * Eta())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Eta()",
+      "Eta()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Eta()",
+      "Eta()"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_eta_eta.hdf5",
+   "status": "ok",
+   "seconds": 0.023832209000829607,
+   "diagrams": 24,
+   "topologies": 24,
+   "generated": "2026-12-02T19:11:24",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_D_Dc": {
+   "tier": 1,
+   "description": "t=1: DMeson(1/2) * DMesonC(1/2) | t=0: bar(DMeson(1/2) * DMesonC(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "DMeson(1/2)",
+      "DMesonC(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "DMeson(1/2)",
+      "DMesonC(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_D_Dc.hdf5",
+   "status": "ok",
+   "seconds": 0.00013562501408159733,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:11:25",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_D_pi+": {
+   "tier": 1,
+   "description": "t=1: DMeson(1/2) * Pion(1) | t=0: bar(DMeson(1/2) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "DMeson(1/2)",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "DMeson(1/2)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_D_pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.00013262499123811722,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:11:26",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_p_pi+": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) * Pion(1) | t=0: bar(Nucleon(1/2) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_p_pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.0025270830374211073,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:11:27",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_pi+_p": {
+   "tier": 1,
+   "description": "t=1: Pion(1) * Nucleon(1/2) | t=0: bar(Pion(1) * Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)",
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)",
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_pi+_p.hdf5",
+   "status": "ok",
+   "seconds": 0.002577791048679501,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:11:28",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_n_pi0": {
+   "tier": 1,
+   "description": "t=1: Nucleon(-1/2) * Pion(0) | t=0: bar(Nucleon(-1/2) * Pion(0))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(-1/2)",
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(-1/2)",
+      "Pion(0)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_n_pi0.hdf5",
+   "status": "ok",
+   "seconds": 0.025144165963865817,
+   "diagrams": 8,
+   "topologies": 8,
+   "generated": "2026-12-02T19:11:28",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_p_K+": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) * Kaon(1/2) | t=0: bar(Nucleon(1/2) * Kaon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Kaon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Kaon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_p_K+.hdf5",
+   "status": "ok",
+   "seconds": 0.0009327500010840595,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:11:29",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_p_K-": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) * KaonC(-1/2) | t=0: bar(Nucleon(1/2) * KaonC(-1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "KaonC(-1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "KaonC(-1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_p_K-.hdf5",
+   "status": "ok",
+   "seconds": 0.0008353329612873495,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:11:30",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_p_eta": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) * Eta() | t=0: bar(Nucleon(1/2) * Eta())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Eta()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Eta()"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_p_eta.hdf5",
+   "status": "ok",
+   "seconds": 0.03693150001345202,
+   "diagrams": 13,
+   "topologies": 13,
+   "generated": "2026-12-02T19:11:32",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_p_phi": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) * Phi() | t=0: bar(Nucleon(1/2) * Phi())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Phi()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Phi()"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_p_phi.hdf5",
+   "status": "ok",
+   "seconds": 0.0004688330227509141,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:11:32",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Lambda_pi+": {
+   "tier": 1,
+   "description": "t=1: Lambda() * Pion(1) | t=0: bar(Lambda() * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Lambda()",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Lambda()",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Lambda_pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.0006779170362278819,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:11:33",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Sigma+_pi+": {
+   "tier": 1,
+   "description": "t=1: Sigma(1) * Pion(1) | t=0: bar(Sigma(1) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Sigma(1)",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Sigma(1)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Sigma+_pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.0009581670165061951,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:11:34",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Xi0_pi+": {
+   "tier": 1,
+   "description": "t=1: Xi(1/2) * Pion(1) | t=0: bar(Xi(1/2) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Xi(1/2)",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Xi(1/2)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Xi0_pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.00043524999637156725,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:11:35",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Delta++_pi+": {
+   "tier": 1,
+   "description": "t=1: Delta(3/2) * Pion(1) | t=0: bar(Delta(3/2) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Delta(3/2)",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Delta(3/2)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Delta++_pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.06692112499149516,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:11:36",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Lambda_K+": {
+   "tier": 1,
+   "description": "t=1: Lambda() * Kaon(1/2) | t=0: bar(Lambda() * Kaon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Lambda()",
+      "Kaon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Lambda()",
+      "Kaon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Lambda_K+.hdf5",
+   "status": "ok",
+   "seconds": 0.000678999989759177,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:11:37",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Omega_pi+": {
+   "tier": 1,
+   "description": "t=1: Omega() * Pion(1) | t=0: bar(Omega() * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Omega()",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Omega()",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Omega_pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.0012173749855719507,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:11:38",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_pp": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) * Nucleon(1/2) | t=0: bar(Nucleon(1/2) * Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_pp.hdf5",
+   "status": "ok",
+   "seconds": 0.08704937499715015,
+   "diagrams": 6,
+   "topologies": 6,
+   "generated": "2026-12-02T19:11:39",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_pn": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) * Nucleon(-1/2) | t=0: bar(Nucleon(1/2) * Nucleon(-1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(-1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(-1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_pn.hdf5",
+   "status": "ok",
+   "seconds": 0.05133074999321252,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:11:40",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_nn": {
+   "tier": 1,
+   "description": "t=1: Nucleon(-1/2) * Nucleon(-1/2) | t=0: bar(Nucleon(-1/2) * Nucleon(-1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(-1/2)",
+      "Nucleon(-1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(-1/2)",
+      "Nucleon(-1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_nn.hdf5",
+   "status": "ok",
+   "seconds": 0.08711879199836403,
+   "diagrams": 6,
+   "topologies": 6,
+   "generated": "2026-12-02T19:11:41",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Lambda_p": {
+   "tier": 1,
+   "description": "t=1: Lambda() * Nucleon(1/2) | t=0: bar(Lambda() * Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Lambda()",
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Lambda()",
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Lambda_p.hdf5",
+   "status": "ok",
+   "seconds": 0.015023791987914592,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:11:42",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Sigma+_p": {
+   "tier": 1,
+   "description": "t=1: Sigma(1) * Nucleon(1/2) | t=0: bar(Sigma(1) * Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Sigma(1)",
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Sigma(1)",
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Sigma+_p.hdf5",
+   "status": "ok",
+   "seconds": 0.025394583004526794,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:11:42",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Xi0_p": {
+   "tier": 1,
+   "description": "t=1: Xi(1/2) * Nucleon(1/2) | t=0: bar(Xi(1/2) * Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Xi(1/2)",
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Xi(1/2)",
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Xi0_p.hdf5",
+   "status": "ok",
+   "seconds": 0.006950125040020794,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:11:43",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Omega_p": {
+   "tier": 1,
+   "description": "t=1: Omega() * Nucleon(1/2) | t=0: bar(Omega() * Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Omega()",
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Omega()",
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Omega_p.hdf5",
+   "status": "ok",
+   "seconds": 0.008980958024039865,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:11:44",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Lambda_Lambda": {
+   "tier": 1,
+   "description": "t=1: Lambda() * Lambda() | t=0: bar(Lambda() * Lambda())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Lambda()",
+      "Lambda()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Lambda()",
+      "Lambda()"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Lambda_Lambda.hdf5",
+   "status": "ok",
+   "seconds": 0.013580665981862694,
+   "diagrams": 6,
+   "topologies": 6,
+   "generated": "2026-12-02T19:11:45",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Xi0_Xi0": {
+   "tier": 1,
+   "description": "t=1: Xi(1/2) * Xi(1/2) | t=0: bar(Xi(1/2) * Xi(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Xi(1/2)",
+      "Xi(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Xi(1/2)",
+      "Xi(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Xi0_Xi0.hdf5",
+   "status": "ok",
+   "seconds": 0.09006683301413432,
+   "diagrams": 6,
+   "topologies": 6,
+   "generated": "2026-12-02T19:11:46",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Sigma+_Sigma+": {
+   "tier": 1,
+   "description": "t=1: Sigma(1) * Sigma(1) | t=0: bar(Sigma(1) * Sigma(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Sigma(1)",
+      "Sigma(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Sigma(1)",
+      "Sigma(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Sigma+_Sigma+.hdf5",
+   "status": "ok",
+   "seconds": 0.0889725839952007,
+   "diagrams": 6,
+   "topologies": 6,
+   "generated": "2026-12-02T19:11:48",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_pipi_I0": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1, 1), I=0, I3=0, A=Pion, B=Pion) | t=0: bar(twoHO(rep=(1, 1), I=0, I3=0, A=Pion, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=0, I3=0, A=Pion, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=0, I3=0, A=Pion, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_pipi_I0.hdf5",
+   "status": "ok",
+   "seconds": 0.03512374998535961,
+   "diagrams": 9,
+   "topologies": 9,
+   "generated": "2026-12-02T19:11:48",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_pipi_I1": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1, 1), I=1, I3=1, A=Pion, B=Pion) | t=0: bar(twoHO(rep=(1, 1), I=1, I3=1, A=Pion, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=1, I3=1, A=Pion, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=1, I3=1, A=Pion, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_pipi_I1.hdf5",
+   "status": "ok",
+   "seconds": 0.008855583029799163,
+   "diagrams": 6,
+   "topologies": 6,
+   "generated": "2026-12-02T19:11:49",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_pipi_I1_I3_0": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1, 1), I=1, I3=0, A=Pion, B=Pion) | t=0: bar(twoHO(rep=(1, 1), I=1, I3=0, A=Pion, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=1, I3=0, A=Pion, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=1, I3=0, A=Pion, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_pipi_I1_I3_0.hdf5",
+   "status": "ok",
+   "seconds": 0.000794875028077513,
+   "diagrams": 6,
+   "topologies": 6,
+   "generated": "2026-12-02T19:11:50",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_pipi_I2_I3_0": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1, 1), I=2, I3=0, A=Pion, B=Pion) | t=0: bar(twoHO(rep=(1, 1), I=2, I3=0, A=Pion, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=2, I3=0, A=Pion, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=2, I3=0, A=Pion, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_pipi_I2_I3_0.hdf5",
+   "status": "ok",
+   "seconds": 0.03510499995900318,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:11:51",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_pipi_I2_I3_1": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1, 1), I=2, I3=1, A=Pion, B=Pion) | t=0: bar(twoHO(rep=(1, 1), I=2, I3=1, A=Pion, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=2, I3=1, A=Pion, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=2, I3=1, A=Pion, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_pipi_I2_I3_1.hdf5",
+   "status": "ok",
+   "seconds": 0.009042333986144513,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:11:52",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_NN_I0": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon) | t=0: bar(twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_NN_I0.hdf5",
+   "status": "ok",
+   "seconds": 0.2224764580023475,
+   "diagrams": 8,
+   "topologies": 8,
+   "generated": "2026-12-02T19:11:53",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_NN_I1_I3_0": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1/2), I=1, I3=0, A=Nucleon, B=Nucleon) | t=0: bar(twoHO(rep=(1/2, 1/2), I=1, I3=0, A=Nucleon, B=Nucleon))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=1, I3=0, A=Nucleon, B=Nucleon)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=1, I3=0, A=Nucleon, B=Nucleon)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_NN_I1_I3_0.hdf5",
+   "status": "ok",
+   "seconds": 0.22053716599475592,
+   "diagrams": 8,
+   "topologies": 8,
+   "generated": "2026-12-02T19:11:54",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_KKbar_I0": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Kaon, B=KaonC) | t=0: bar(twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Kaon, B=KaonC))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Kaon, B=KaonC)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Kaon, B=KaonC)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_KKbar_I0.hdf5",
+   "status": "ok",
+   "seconds": 0.0005518749821931124,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:11:55",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_KKbar_I1_I3_0": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1/2), I=1, I3=0, A=Kaon, B=KaonC) | t=0: bar(twoHO(rep=(1/2, 1/2), I=1, I3=0, A=Kaon, B=KaonC))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=1, I3=0, A=Kaon, B=KaonC)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=1, I3=0, A=Kaon, B=KaonC)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_KKbar_I1_I3_0.hdf5",
+   "status": "ok",
+   "seconds": 0.0005473329802043736,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:11:56",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_KK_I1_I3_0": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1/2), I=1, I3=0, A=Kaon, B=Kaon) | t=0: bar(twoHO(rep=(1/2, 1/2), I=1, I3=0, A=Kaon, B=Kaon))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=1, I3=0, A=Kaon, B=Kaon)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=1, I3=0, A=Kaon, B=Kaon)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_KK_I1_I3_0.hdf5",
+   "status": "ok",
+   "seconds": 0.00044074998004361987,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:11:57",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_NK_I0": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Kaon) | t=0: bar(twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Kaon))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Kaon)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Kaon)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_NK_I0.hdf5",
+   "status": "ok",
+   "seconds": 0.0022156659979373217,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:11:58",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_NK_I1_I3_0": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1/2), I=1, I3=0, A=Nucleon, B=Kaon) | t=0: bar(twoHO(rep=(1/2, 1/2), I=1, I3=0, A=Nucleon, B=Kaon))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=1, I3=0, A=Nucleon, B=Kaon)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=1, I3=0, A=Nucleon, B=Kaon)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_NK_I1_I3_0.hdf5",
+   "status": "ok",
+   "seconds": 0.002140500000678003,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:11:59",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_NKbar_I0": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=KaonC) | t=0: bar(twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=KaonC))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=KaonC)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=KaonC)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_NKbar_I0.hdf5",
+   "status": "ok",
+   "seconds": 0.003104083996731788,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:12:00",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_KbarN_I0": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1/2), I=0, I3=0, A=KaonC, B=Nucleon) | t=0: bar(twoHO(rep=(1/2, 1/2), I=0, I3=0, A=KaonC, B=Nucleon))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=KaonC, B=Nucleon)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=KaonC, B=Nucleon)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_KbarN_I0.hdf5",
+   "status": "ok",
+   "seconds": 0.0031348750344477594,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:12:01",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_NXi_I0": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Xi) | t=0: bar(twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Xi))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Xi)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Xi)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_NXi_I0.hdf5",
+   "status": "ok",
+   "seconds": 0.01769829198019579,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:12:02",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_DDc_I0": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1/2), I=0, I3=0, A=DMeson, B=DMesonC) | t=0: bar(twoHO(rep=(1/2, 1/2), I=0, I3=0, A=DMeson, B=DMesonC))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=DMeson, B=DMesonC)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=DMeson, B=DMesonC)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_DDc_I0.hdf5",
+   "status": "ok",
+   "seconds": 0.0005522919818758965,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:12:03",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Npi_I1half": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Nucleon, B=Pion) | t=0: bar(twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Nucleon, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Nucleon, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Nucleon, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Npi_I1half.hdf5",
+   "status": "ok",
+   "seconds": 0.07953283400274813,
+   "diagrams": 15,
+   "topologies": 15,
+   "generated": "2026-12-02T19:12:03",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Npi_I3half": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1), I=3/2, I3=1/2, A=Nucleon, B=Pion) | t=0: bar(twoHO(rep=(1/2, 1), I=3/2, I3=1/2, A=Nucleon, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=3/2, I3=1/2, A=Nucleon, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=3/2, I3=1/2, A=Nucleon, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Npi_I3half.hdf5",
+   "status": "ok",
+   "seconds": 0.08032587496563792,
+   "diagrams": 15,
+   "topologies": 15,
+   "generated": "2026-12-02T19:12:04",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Kpi_I1half": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Kaon, B=Pion) | t=0: bar(twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Kaon, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Kaon, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Kaon, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Kpi_I1half.hdf5",
+   "status": "ok",
+   "seconds": 0.0013498750049620867,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:12:05",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Kpi_I3half": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1), I=3/2, I3=1/2, A=Kaon, B=Pion) | t=0: bar(twoHO(rep=(1/2, 1), I=3/2, I3=1/2, A=Kaon, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=3/2, I3=1/2, A=Kaon, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=3/2, I3=1/2, A=Kaon, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Kpi_I3half.hdf5",
+   "status": "ok",
+   "seconds": 0.0013599999947473407,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:12:06",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Kpi_I3half_I3_3half": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1), I=3/2, I3=3/2, A=Kaon, B=Pion) | t=0: bar(twoHO(rep=(1/2, 1), I=3/2, I3=3/2, A=Kaon, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=3/2, I3=3/2, A=Kaon, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=3/2, I3=3/2, A=Kaon, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Kpi_I3half_I3_3half.hdf5",
+   "status": "ok",
+   "seconds": 0.00014658301370218396,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:12:07",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Xipi_I1half": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Xi, B=Pion) | t=0: bar(twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Xi, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Xi, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Xi, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Xipi_I1half.hdf5",
+   "status": "ok",
+   "seconds": 0.00438850000500679,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:12:08",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_NSigma_I1half": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Nucleon, B=Sigma) | t=0: bar(twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Nucleon, B=Sigma))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Nucleon, B=Sigma)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Nucleon, B=Sigma)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_NSigma_I1half.hdf5",
+   "status": "ok",
+   "seconds": 0.08820699999341741,
+   "diagrams": 7,
+   "topologies": 7,
+   "generated": "2026-12-02T19:12:09",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Sigmapi_I0": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1, 1), I=0, I3=0, A=Sigma, B=Pion) | t=0: bar(twoHO(rep=(1, 1), I=0, I3=0, A=Sigma, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=0, I3=0, A=Sigma, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=0, I3=0, A=Sigma, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Sigmapi_I0.hdf5",
+   "status": "ok",
+   "seconds": 0.013563000014983118,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:12:10",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Sigmapi_I1_I3_0": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1, 1), I=1, I3=0, A=Sigma, B=Pion) | t=0: bar(twoHO(rep=(1, 1), I=1, I3=0, A=Sigma, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=1, I3=0, A=Sigma, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=1, I3=0, A=Sigma, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Sigmapi_I1_I3_0.hdf5",
+   "status": "ok",
+   "seconds": 0.003076624998357147,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:12:11",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h2h_rho__pipi_I1": {
+   "tier": 1,
+   "description": "t=1: Pion(1) | t=0: bar(twoHO(rep=(1, 1), I=1, I3=1, A=Pion, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=1, I3=1, A=Pion, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h2h_rho__pipi_I1.hdf5",
+   "status": "ok",
+   "seconds": 0.0003560000332072377,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:12:12",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h2h_pipi_I1__rho": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1, 1), I=1, I3=1, A=Pion, B=Pion) | t=0: bar(Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=1, I3=1, A=Pion, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h2h_pipi_I1__rho.hdf5",
+   "status": "ok",
+   "seconds": 0.00041699997382238507,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:12:13",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h2h_sigma__pipi_I0": {
+   "tier": 1,
+   "description": "t=1: sigma(0) | t=0: bar(twoHO(rep=(1, 1), I=0, I3=0, A=Pion, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "sigma(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=0, I3=0, A=Pion, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h2h_sigma__pipi_I0.hdf5",
+   "status": "ok",
+   "seconds": 0.0015862500295042992,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:12:13",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h2h_phi__KKbar_I0": {
+   "tier": 1,
+   "description": "t=1: Phi() | t=0: bar(twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Kaon, B=KaonC))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Phi()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Kaon, B=KaonC)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h2h_phi__KKbar_I0.hdf5",
+   "status": "ok",
+   "seconds": 0.0002307079848833382,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:12:14",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h2h_KKbar_I0__phi": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Kaon, B=KaonC) | t=0: bar(Phi())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Kaon, B=KaonC)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Phi()"
+     ]
+    }
+   ],
+   "file": "diagrams/1h2h_KKbar_I0__phi.hdf5",
+   "status": "ok",
+   "seconds": 0.0002419580123387277,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:12:15",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h2h_eta__KKbar_I0": {
+   "tier": 1,
+   "description": "t=1: Eta() | t=0: bar(twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Kaon, B=KaonC))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Eta()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Kaon, B=KaonC)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h2h_eta__KKbar_I0.hdf5",
+   "status": "ok",
+   "seconds": 0.0002710410044528544,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:12:16",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h2h_Kstar__Kpi_I1half": {
+   "tier": 1,
+   "description": "t=1: Kaon(1/2) | t=0: bar(twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Kaon, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Kaon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Kaon, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h2h_Kstar__Kpi_I1half.hdf5",
+   "status": "ok",
+   "seconds": 0.0002205829950980842,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:12:17",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h2h_Delta+__Npi_I3half": {
+   "tier": 1,
+   "description": "t=1: Delta(1/2) | t=0: bar(twoHO(rep=(1/2, 1), I=3/2, I3=1/2, A=Nucleon, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Delta(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=3/2, I3=1/2, A=Nucleon, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h2h_Delta+__Npi_I3half.hdf5",
+   "status": "ok",
+   "seconds": 0.005655582994222641,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:12:18",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h2h_p__Npi_I1half": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) | t=0: bar(twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Nucleon, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Nucleon, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h2h_p__Npi_I1half.hdf5",
+   "status": "ok",
+   "seconds": 0.0022713750367984176,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:12:19",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h2h_Npi_I1half__p": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Nucleon, B=Pion) | t=0: bar(Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Nucleon, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h2h_Npi_I1half__p.hdf5",
+   "status": "ok",
+   "seconds": 0.0021444999729283154,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:12:20",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h2h_Lambda__Sigmapi_I0": {
+   "tier": 1,
+   "description": "t=1: Lambda() | t=0: bar(twoHO(rep=(1, 1), I=0, I3=0, A=Sigma, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Lambda()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=0, I3=0, A=Sigma, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h2h_Lambda__Sigmapi_I0.hdf5",
+   "status": "ok",
+   "seconds": 0.0005913329659961164,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:12:21",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h2h_Lambda__NKbar_I0": {
+   "tier": 1,
+   "description": "t=1: Lambda() | t=0: bar(twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=KaonC))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Lambda()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=KaonC)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h2h_Lambda__NKbar_I0.hdf5",
+   "status": "ok",
+   "seconds": 0.0004117499920539558,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:12:22",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h2h_Sigma+__Lambda_pi+": {
+   "tier": 1,
+   "description": "t=1: Sigma(1) | t=0: bar(Lambda() * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Sigma(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Lambda()",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h2h_Sigma+__Lambda_pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.00019354099640622735,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:12:23",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_pi+pi+pi+": {
+   "tier": 1,
+   "description": "t=1: Pion(1) * Pion(1) * Pion(1) | t=0: bar(Pion(1) * Pion(1) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(1)",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(1)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_pi+pi+pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.0007751670200377703,
+   "diagrams": 36,
+   "topologies": 36,
+   "generated": "2026-12-02T19:12:24",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_pi+pi+pi0": {
+   "tier": 1,
+   "description": "t=1: Pion(1) * Pion(1) * Pion(0) | t=0: bar(Pion(1) * Pion(1) * Pion(0))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(1)",
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(1)",
+      "Pion(0)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_pi+pi+pi0.hdf5",
+   "status": "ok",
+   "seconds": 0.10762083297595382,
+   "diagrams": 84,
+   "topologies": 84,
+   "generated": "2026-12-02T19:12:25",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_pi+pi+pi-": {
+   "tier": 1,
+   "description": "t=1: Pion(1) * Pion(1) * Pion(-1) | t=0: bar(Pion(1) * Pion(1) * Pion(-1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(1)",
+      "Pion(-1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(1)",
+      "Pion(-1)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_pi+pi+pi-.hdf5",
+   "status": "ok",
+   "seconds": 0.0007678340189158916,
+   "diagrams": 36,
+   "topologies": 36,
+   "generated": "2026-12-02T19:12:25",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_pi+pi0pi-": {
+   "tier": 1,
+   "description": "t=1: Pion(1) * Pion(0) * Pion(-1) | t=0: bar(Pion(1) * Pion(0) * Pion(-1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(0)",
+      "Pion(-1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(0)",
+      "Pion(-1)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_pi+pi0pi-.hdf5",
+   "status": "ok",
+   "seconds": 0.1101325000054203,
+   "diagrams": 84,
+   "topologies": 84,
+   "generated": "2026-12-02T19:12:27",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_K+K+K+": {
+   "tier": 1,
+   "description": "t=1: Kaon(1/2) * Kaon(1/2) * Kaon(1/2) | t=0: bar(Kaon(1/2) * Kaon(1/2) * Kaon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Kaon(1/2)",
+      "Kaon(1/2)",
+      "Kaon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Kaon(1/2)",
+      "Kaon(1/2)",
+      "Kaon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_K+K+K+.hdf5",
+   "status": "ok",
+   "seconds": 0.0007855410221964121,
+   "diagrams": 36,
+   "topologies": 36,
+   "generated": "2026-12-02T19:12:28",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_pi+pi+K+": {
+   "tier": 1,
+   "description": "t=1: Pion(1) * Pion(1) * Kaon(1/2) | t=0: bar(Pion(1) * Pion(1) * Kaon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(1)",
+      "Kaon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(1)",
+      "Kaon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_pi+pi+K+.hdf5",
+   "status": "ok",
+   "seconds": 0.00044179201358929276,
+   "diagrams": 12,
+   "topologies": 12,
+   "generated": "2026-12-02T19:12:29",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_pi+K+Kbar0": {
+   "tier": 1,
+   "description": "t=1: Pion(1) * Kaon(1/2) * KaonC(1/2) | t=0: bar(Pion(1) * Kaon(1/2) * KaonC(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)",
+      "Kaon(1/2)",
+      "KaonC(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)",
+      "Kaon(1/2)",
+      "KaonC(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_pi+K+Kbar0.hdf5",
+   "status": "ok",
+   "seconds": 0.00021612498676404357,
+   "diagrams": 8,
+   "topologies": 8,
+   "generated": "2026-12-02T19:12:29",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_eta_pi+pi+": {
+   "tier": 1,
+   "description": "t=1: Eta() * Pion(1) * Pion(1) | t=0: bar(Eta() * Pion(1) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Eta()",
+      "Pion(1)",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Eta()",
+      "Pion(1)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_eta_pi+pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.10857308399863541,
+   "diagrams": 120,
+   "topologies": 120,
+   "generated": "2026-12-02T19:12:31",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_pipi_I0_pi+": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1, 1), I=0, I3=0, A=Pion, B=Pion) * Pion(1) | t=0: bar(twoHO(rep=(1, 1), I=0, I3=0, A=Pion, B=Pion) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=0, I3=0, A=Pion, B=Pion)",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=0, I3=0, A=Pion, B=Pion)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_pipi_I0_pi+.hdf5",
+   "status": "ok",
+   "seconds": 3.8883654169621877,
+   "diagrams": 241,
+   "topologies": 241,
+   "generated": "2026-12-02T19:12:36",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_p_pi+pi+": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) * Pion(1) * Pion(1) | t=0: bar(Nucleon(1/2) * Pion(1) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Pion(1)",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Pion(1)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_p_pi+pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.3861536250333302,
+   "diagrams": 42,
+   "topologies": 42,
+   "generated": "2026-12-02T19:12:37",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_p_pi+pi-": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) * Pion(1) * Pion(-1) | t=0: bar(Nucleon(1/2) * Pion(1) * Pion(-1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Pion(1)",
+      "Pion(-1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Pion(1)",
+      "Pion(-1)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_p_pi+pi-.hdf5",
+   "status": "ok",
+   "seconds": 0.335977082955651,
+   "diagrams": 42,
+   "topologies": 42,
+   "generated": "2026-12-02T19:12:38",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_p_pipi_I0": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) * twoHO(rep=(1, 1), I=0, I3=0, A=Pion, B=Pion) | t=0: bar(Nucleon(1/2) * twoHO(rep=(1, 1), I=0, I3=0, A=Pion, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "twoHO(rep=(1, 1), I=0, I3=0, A=Pion, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "twoHO(rep=(1, 1), I=0, I3=0, A=Pion, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_p_pipi_I0.hdf5",
+   "status": "ok",
+   "seconds": 116.84165325004142,
+   "diagrams": 367,
+   "topologies": 367,
+   "generated": "2026-12-02T19:14:36",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_p_K+pi+": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) * Kaon(1/2) * Pion(1) | t=0: bar(Nucleon(1/2) * Kaon(1/2) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Kaon(1/2)",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Kaon(1/2)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_p_K+pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.04874449997441843,
+   "diagrams": 14,
+   "topologies": 14,
+   "generated": "2026-12-02T19:14:38",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "1h3h_pi+__pi+pi+pi-": {
+   "tier": 1,
+   "description": "t=1: Pion(1) | t=0: bar(Pion(1) * Pion(1) * Pion(-1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(1)",
+      "Pion(-1)"
+     ]
+    }
+   ],
+   "file": "diagrams/1h3h_pi+__pi+pi+pi-.hdf5",
+   "status": "ok",
+   "seconds": 0.00014583399752154946,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:14:39",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h3h_Npi_I1half__p_pi+pi-": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Nucleon, B=Pion) | t=0: bar(Nucleon(1/2) * Pion(1) * Pion(-1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Nucleon, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Pion(1)",
+      "Pion(-1)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h3h_Npi_I1half__p_pi+pi-.hdf5",
+   "status": "ok",
+   "seconds": 0.20085179200395942,
+   "diagrams": 27,
+   "topologies": 27,
+   "generated": "2026-12-02T19:14:40",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_pi+_pi0_pi+": {
+   "tier": 1,
+   "description": "t=1: Pion(1) | t=2: Pion(0) | t=0: bar(Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_pi+_pi0_pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.0002055420191027224,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:14:40",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_pi+_sigma_pi+": {
+   "tier": 1,
+   "description": "t=1: Pion(1) | t=2: sigma(0) | t=0: bar(Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "sigma(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_pi+_sigma_pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.00021845800802111626,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:14:41",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_K+_pi0_K+": {
+   "tier": 1,
+   "description": "t=1: Kaon(1/2) | t=2: Pion(0) | t=0: bar(Kaon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Kaon(1/2)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Kaon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_K+_pi0_K+.hdf5",
+   "status": "ok",
+   "seconds": 0.00017445802222937346,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:14:42",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_K+_sigma_K+": {
+   "tier": 1,
+   "description": "t=1: Kaon(1/2) | t=2: sigma(0) | t=0: bar(Kaon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Kaon(1/2)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "sigma(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Kaon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_K+_sigma_K+.hdf5",
+   "status": "ok",
+   "seconds": 0.0001764589687809348,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:14:43",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_K+_phi_K+": {
+   "tier": 1,
+   "description": "t=1: Kaon(1/2) | t=2: Phi() | t=0: bar(Kaon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Kaon(1/2)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Phi()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Kaon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_K+_phi_K+.hdf5",
+   "status": "ok",
+   "seconds": 0.00011445797281339765,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:14:44",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_D_pi0_D": {
+   "tier": 1,
+   "description": "t=1: DMeson(1/2) | t=2: Pion(0) | t=0: bar(DMeson(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "DMeson(1/2)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "DMeson(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_D_pi0_D.hdf5",
+   "status": "ok",
+   "seconds": 0.0001722919987514615,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:14:45",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_p_pi0_p": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) | t=2: Pion(0) | t=0: bar(Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_p_pi0_p.hdf5",
+   "status": "ok",
+   "seconds": 0.004583582980558276,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:14:46",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_p_sigma_p": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) | t=2: sigma(0) | t=0: bar(Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "sigma(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_p_sigma_p.hdf5",
+   "status": "ok",
+   "seconds": 0.0015416249516420066,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:14:47",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_p_eta_p": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) | t=2: Eta() | t=0: bar(Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Eta()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_p_eta_p.hdf5",
+   "status": "ok",
+   "seconds": 0.0013261249987408519,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:14:48",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_p_phi_p": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) | t=2: Phi() | t=0: bar(Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Phi()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_p_phi_p.hdf5",
+   "status": "ok",
+   "seconds": 0.0001876670285128057,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:14:49",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_n_pi0_n": {
+   "tier": 1,
+   "description": "t=1: Nucleon(-1/2) | t=2: Pion(0) | t=0: bar(Nucleon(-1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(-1/2)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(-1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_n_pi0_n.hdf5",
+   "status": "ok",
+   "seconds": 0.0010579579975456,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:14:50",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_p_pi-_n": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) | t=2: Pion(-1) | t=0: bar(Nucleon(-1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Pion(-1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(-1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_p_pi-_n.hdf5",
+   "status": "ok",
+   "seconds": 0.0003196659963577986,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:14:50",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_Lambda_sigma_Lambda": {
+   "tier": 1,
+   "description": "t=1: Lambda() | t=2: sigma(0) | t=0: bar(Lambda())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Lambda()"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "sigma(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Lambda()"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_Lambda_sigma_Lambda.hdf5",
+   "status": "ok",
+   "seconds": 0.0004052920266985893,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:14:51",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_Sigma+_pi0_Sigma+": {
+   "tier": 1,
+   "description": "t=1: Sigma(1) | t=2: Pion(0) | t=0: bar(Sigma(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Sigma(1)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Sigma(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_Sigma+_pi0_Sigma+.hdf5",
+   "status": "ok",
+   "seconds": 0.0007320000440813601,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:14:52",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_Xi0_sigma_Xi0": {
+   "tier": 1,
+   "description": "t=1: Xi(1/2) | t=2: sigma(0) | t=0: bar(Xi(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Xi(1/2)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "sigma(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Xi(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_Xi0_sigma_Xi0.hdf5",
+   "status": "ok",
+   "seconds": 0.0005122909788042307,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:14:53",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_Omega_phi_Omega": {
+   "tier": 1,
+   "description": "t=1: Omega() | t=2: Phi() | t=0: bar(Omega())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Omega()"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Phi()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Omega()"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_Omega_phi_Omega.hdf5",
+   "status": "ok",
+   "seconds": 0.03929766599321738,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:14:54",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_Delta++_pi0_Delta++": {
+   "tier": 1,
+   "description": "t=1: Delta(3/2) | t=2: Pion(0) | t=0: bar(Delta(3/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Delta(3/2)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Delta(3/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_Delta++_pi0_Delta++.hdf5",
+   "status": "ok",
+   "seconds": 0.01990474999183789,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:14:55",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_Delta+_pi0_p": {
+   "tier": 1,
+   "description": "t=1: Delta(1/2) | t=2: Pion(0) | t=0: bar(Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Delta(1/2)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_Delta+_pi0_p.hdf5",
+   "status": "ok",
+   "seconds": 0.0026346249505877495,
+   "diagrams": 2,
+   "topologies": 2,
+   "generated": "2026-12-02T19:14:56",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_p_K-_Lambda": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) | t=2: KaonC(-1/2) | t=0: bar(Lambda())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "KaonC(-1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Lambda()"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_p_K-_Lambda.hdf5",
+   "status": "ok",
+   "seconds": 0.000185375043656677,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:14:57",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_Sigma+_pi-_Lambda": {
+   "tier": 1,
+   "description": "t=1: Sigma(1) | t=2: Pion(-1) | t=0: bar(Lambda())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Sigma(1)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Pion(-1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Lambda()"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_Sigma+_pi-_Lambda.hdf5",
+   "status": "ok",
+   "seconds": 0.0001842080382630229,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:14:58",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_pi+pi+_pi0_pi+pi+": {
+   "tier": 1,
+   "description": "t=1: Pion(1) * Pion(1) | t=2: Pion(0) | t=0: bar(Pion(1) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_pi+pi+_pi0_pi+pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.0027525000041350722,
+   "diagrams": 16,
+   "topologies": 16,
+   "generated": "2026-12-02T19:14:59",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_pp_pi0_pp": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) * Nucleon(1/2) | t=2: Pion(0) | t=0: bar(Nucleon(1/2) * Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_pp_pi0_pp.hdf5",
+   "status": "ok",
+   "seconds": 3.9680984169826843,
+   "diagrams": 28,
+   "topologies": 28,
+   "generated": "2026-12-02T19:15:04",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_Npi_I1half_pi0_p": {
+   "tier": 1,
+   "description": "t=1: twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Nucleon, B=Pion) | t=2: Pion(0) | t=0: bar(Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Nucleon, B=Pion)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_Npi_I1half_pi0_p.hdf5",
+   "status": "ok",
+   "seconds": 0.04938645794754848,
+   "diagrams": 12,
+   "topologies": 12,
+   "generated": "2026-12-02T19:15:04",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "J_pi+__pi+": {
+   "tier": 1,
+   "description": "t=2: Pion(1) | t=0: bar(Pion(1))",
+   "slices": [
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/J_pi+__pi+.hdf5",
+   "status": "ok",
+   "seconds": 7.999996887519956e-05,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:15:05",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "J_K+__K+": {
+   "tier": 1,
+   "description": "t=2: Kaon(1/2) | t=0: bar(Kaon(1/2))",
+   "slices": [
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Kaon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Kaon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/J_K+__K+.hdf5",
+   "status": "ok",
+   "seconds": 8.07089963927865e-05,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:15:06",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "J_K+__Kpi_I1half": {
+   "tier": 1,
+   "description": "t=2: Kaon(1/2) | t=0: bar(twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Kaon, B=Pion))",
+   "slices": [
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Kaon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1), I=1/2, I3=1/2, A=Kaon, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/J_K+__Kpi_I1half.hdf5",
+   "status": "ok",
+   "seconds": 0.00022250000620260835,
+   "diagrams": 1,
+   "topologies": 1,
+   "generated": "2026-12-02T19:15:07",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "J_sigma__pipi_I0": {
+   "tier": 1,
+   "description": "t=2: sigma(0) | t=0: bar(twoHO(rep=(1, 1), I=0, I3=0, A=Pion, B=Pion))",
+   "slices": [
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "sigma(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1, 1), I=0, I3=0, A=Pion, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/J_sigma__pipi_I0.hdf5",
+   "status": "ok",
+   "seconds": 0.001635707973036915,
+   "diagrams": 3,
+   "topologies": 3,
+   "generated": "2026-12-02T19:15:08",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "4pt_p_pi0_pi0_p": {
+   "tier": 1,
+   "description": "t=1: Nucleon(1/2) | t=2: Pion(0) | t=3: Pion(0) | t=0: bar(Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 3,
+     "bar": false,
+     "hadrons": [
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/4pt_p_pi0_pi0_p.hdf5",
+   "status": "ok",
+   "seconds": 0.026681540999561548,
+   "diagrams": 8,
+   "topologies": 8,
+   "generated": "2026-12-02T19:15:09",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "4pt_pi+_pi0_sigma_pi+": {
+   "tier": 1,
+   "description": "t=1: Pion(1) | t=2: Pion(0) | t=3: sigma(0) | t=0: bar(Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "Pion(0)"
+     ]
+    },
+    {
+     "t": 3,
+     "bar": false,
+     "hadrons": [
+      "sigma(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/4pt_pi+_pi0_sigma_pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.001595082983840257,
+   "diagrams": 8,
+   "topologies": 8,
+   "generated": "2026-12-02T19:15:10",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Delta++_p": {
+   "tier": 2,
+   "description": "t=1: Delta(3/2) * Nucleon(1/2) | t=0: bar(Delta(3/2) * Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Delta(3/2)",
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Delta(3/2)",
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Delta++_p.hdf5",
+   "status": "ok",
+   "seconds": 3.0167270829551853,
+   "diagrams": 4,
+   "topologies": 4,
+   "generated": "2026-12-02T19:15:14",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_NDelta_I1_I3_0": {
+   "tier": 2,
+   "description": "t=1: twoHO(rep=(1/2, 3/2), I=1, I3=0, A=Nucleon, B=Delta) | t=0: bar(twoHO(rep=(1/2, 3/2), I=1, I3=0, A=Nucleon, B=Delta))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 3/2), I=1, I3=0, A=Nucleon, B=Delta)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 3/2), I=1, I3=0, A=Nucleon, B=Delta)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_NDelta_I1_I3_0.hdf5",
+   "status": "ok",
+   "seconds": 10.270190333016217,
+   "diagrams": 13,
+   "topologies": 13,
+   "generated": "2026-12-02T19:15:25",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_piDelta_I1half": {
+   "tier": 2,
+   "description": "t=1: twoHO(rep=(1, 3/2), I=1/2, I3=1/2, A=Pion, B=Delta) | t=0: bar(twoHO(rep=(1, 3/2), I=1/2, I3=1/2, A=Pion, B=Delta))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1, 3/2), I=1/2, I3=1/2, A=Pion, B=Delta)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1, 3/2), I=1/2, I3=1/2, A=Pion, B=Delta)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_piDelta_I1half.hdf5",
+   "status": "ok",
+   "seconds": 0.8276646659942344,
+   "diagrams": 14,
+   "topologies": 14,
+   "generated": "2026-12-02T19:15:27",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Deltapi_I3half_I3_3half": {
+   "tier": 2,
+   "description": "t=1: twoHO(rep=(3/2, 1), I=3/2, I3=3/2, A=Delta, B=Pion) | t=0: bar(twoHO(rep=(3/2, 1), I=3/2, I3=3/2, A=Delta, B=Pion))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(3/2, 1), I=3/2, I3=3/2, A=Delta, B=Pion)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(3/2, 1), I=3/2, I3=3/2, A=Delta, B=Pion)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Deltapi_I3half_I3_3half.hdf5",
+   "status": "ok",
+   "seconds": 1.0965226250118576,
+   "diagrams": 14,
+   "topologies": 14,
+   "generated": "2026-12-02T19:15:29",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_Delta++_pi+pi+": {
+   "tier": 2,
+   "description": "t=1: Delta(3/2) * Pion(1) * Pion(1) | t=0: bar(Delta(3/2) * Pion(1) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Delta(3/2)",
+      "Pion(1)",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Delta(3/2)",
+      "Pion(1)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_Delta++_pi+pi+.hdf5",
+   "status": "ok",
+   "seconds": 11.126647916971706,
+   "diagrams": 38,
+   "topologies": 38,
+   "generated": "2026-12-02T19:15:41",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_pp_pi+": {
+   "tier": 2,
+   "description": "t=1: Nucleon(1/2) * Nucleon(1/2) * Pion(1) | t=0: bar(Nucleon(1/2) * Nucleon(1/2) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(1/2)",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(1/2)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_pp_pi+.hdf5",
+   "status": "ok",
+   "seconds": 19.34424800000852,
+   "diagrams": 66,
+   "topologies": 66,
+   "generated": "2026-12-02T19:16:01",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_pp_pi-": {
+   "tier": 2,
+   "description": "t=1: Nucleon(1/2) * Nucleon(1/2) * Pion(-1) | t=0: bar(Nucleon(1/2) * Nucleon(1/2) * Pion(-1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(1/2)",
+      "Pion(-1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(1/2)",
+      "Pion(-1)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_pp_pi-.hdf5",
+   "status": "ok",
+   "seconds": 18.455367916962132,
+   "diagrams": 66,
+   "topologies": 66,
+   "generated": "2026-12-02T19:16:20",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_pn_pi+": {
+   "tier": 2,
+   "description": "t=1: Nucleon(1/2) * Nucleon(-1/2) * Pion(1) | t=0: bar(Nucleon(1/2) * Nucleon(-1/2) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(-1/2)",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(-1/2)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_pn_pi+.hdf5",
+   "status": "ok",
+   "seconds": 13.029486499959603,
+   "diagrams": 49,
+   "topologies": 49,
+   "generated": "2026-12-02T19:16:34",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_NN_I0_pi+": {
+   "tier": 2,
+   "description": "t=1: twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon) * Pion(1) | t=0: bar(twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon)",
+      "Pion(1)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_NN_I0_pi+.hdf5",
+   "status": "ok",
+   "seconds": 210.85306041699369,
+   "diagrams": 188,
+   "topologies": 188,
+   "generated": "2026-12-02T19:20:06",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_Lambda_NN_I0": {
+   "tier": 2,
+   "description": "t=1: Lambda() * twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon) | t=0: bar(Lambda() * twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Lambda()",
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Lambda()",
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_Lambda_NN_I0.hdf5",
+   "status": "ok",
+   "seconds": 583.8797353329719,
+   "diagrams": 98,
+   "topologies": 98,
+   "generated": "2026-12-02T19:29:52",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_Lambda_Lambda_p": {
+   "tier": 2,
+   "description": "t=1: Lambda() * Lambda() * Nucleon(1/2) | t=0: bar(Lambda() * Lambda() * Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Lambda()",
+      "Lambda()",
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Lambda()",
+      "Lambda()",
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_Lambda_Lambda_p.hdf5",
+   "status": "ok",
+   "seconds": 60.94444608304184,
+   "diagrams": 82,
+   "topologies": 82,
+   "generated": "2026-12-02T19:30:54",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h3h_pp__pn_pi+": {
+   "tier": 2,
+   "description": "t=1: Nucleon(1/2) * Nucleon(1/2) | t=0: bar(Nucleon(1/2) * Nucleon(-1/2) * Pion(1))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(-1/2)",
+      "Pion(1)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h3h_pp__pn_pi+.hdf5",
+   "status": "ok",
+   "seconds": 0.5929791670059785,
+   "diagrams": 12,
+   "topologies": 12,
+   "generated": "2026-12-02T19:30:55",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3pt_NN_I0_sigma_NN_I0": {
+   "tier": 2,
+   "description": "t=1: twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon) | t=2: sigma(0) | t=0: bar(twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon)"
+     ]
+    },
+    {
+     "t": 2,
+     "bar": false,
+     "hadrons": [
+      "sigma(0)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon)"
+     ]
+    }
+   ],
+   "file": "diagrams/3pt_NN_I0_sigma_NN_I0.hdf5",
+   "status": "ok",
+   "seconds": 11.946644333016593,
+   "diagrams": 48,
+   "topologies": 48,
+   "generated": "2026-12-02T19:31:08",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Delta++_Delta++": {
+   "tier": 3,
+   "description": "t=1: Delta(3/2) * Delta(3/2) | t=0: bar(Delta(3/2) * Delta(3/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Delta(3/2)",
+      "Delta(3/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Delta(3/2)",
+      "Delta(3/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Delta++_Delta++.hdf5",
+   "status": "ok",
+   "seconds": 730.9921768330387,
+   "diagrams": 10,
+   "topologies": 10,
+   "generated": "2026-12-02T19:43:21",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "2h_Omega_Omega": {
+   "tier": 3,
+   "description": "t=1: Omega() * Omega() | t=0: bar(Omega() * Omega())",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Omega()",
+      "Omega()"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Omega()",
+      "Omega()"
+     ]
+    }
+   ],
+   "file": "diagrams/2h_Omega_Omega.hdf5",
+   "status": "ok",
+   "seconds": 772.5491744579631,
+   "diagrams": 10,
+   "topologies": 10,
+   "generated": "2026-12-02T19:44:03",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_ppn": {
+   "tier": 3,
+   "description": "t=1: Nucleon(1/2) * Nucleon(1/2) * Nucleon(-1/2) | t=0: bar(Nucleon(1/2) * Nucleon(1/2) * Nucleon(-1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(1/2)",
+      "Nucleon(-1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(1/2)",
+      "Nucleon(-1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_ppn.hdf5",
+   "status": "ok",
+   "seconds": 576.7205105419853,
+   "diagrams": 77,
+   "topologies": 77,
+   "generated": "2026-12-02T19:52:59",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_ppp": {
+   "tier": 3,
+   "description": "t=1: Nucleon(1/2) * Nucleon(1/2) * Nucleon(1/2) | t=0: bar(Nucleon(1/2) * Nucleon(1/2) * Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(1/2)",
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(1/2)",
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_ppp.hdf5",
+   "status": "ok",
+   "seconds": 1370.1802477499587,
+   "diagrams": 126,
+   "topologies": 126,
+   "generated": "2026-12-02T19:54:01",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_pnn": {
+   "tier": 3,
+   "description": "t=1: Nucleon(1/2) * Nucleon(-1/2) * Nucleon(-1/2) | t=0: bar(Nucleon(1/2) * Nucleon(-1/2) * Nucleon(-1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(-1/2)",
+      "Nucleon(-1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "Nucleon(1/2)",
+      "Nucleon(-1/2)",
+      "Nucleon(-1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_pnn.hdf5",
+   "status": "ok",
+   "seconds": 643.0111299580312,
+   "diagrams": 77,
+   "topologies": 77,
+   "generated": "2026-12-02T19:54:47",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  },
+  "3h_NN_I0_p": {
+   "tier": 3,
+   "description": "t=1: twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon) * Nucleon(1/2) | t=0: bar(twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon) * Nucleon(1/2))",
+   "slices": [
+    {
+     "t": 1,
+     "bar": false,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon)",
+      "Nucleon(1/2)"
+     ]
+    },
+    {
+     "t": 0,
+     "bar": true,
+     "hadrons": [
+      "twoHO(rep=(1/2, 1/2), I=0, I3=0, A=Nucleon, B=Nucleon)",
+      "Nucleon(1/2)"
+     ]
+    }
+   ],
+   "file": "diagrams/3h_NN_I0_p.hdf5",
+   "status": "ok",
+   "seconds": 9329.430540667032,
+   "diagrams": 300,
+   "topologies": 300,
+   "generated": "2026-12-03T08:35:52",
+   "environment": {
+    "pytortractor_version": "2.2.0",
+    "pytortractor_path": "/Users/herz/PyTorTractor/pytortractor",
+    "python": "3.12.0",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "9f486536da272b5db4d2d11ac7b683c4a041eeba",
+    "uncommitted_changes_in_package": false
+   }
+  }
+ },
+ "created": "2026-12-02T19:10:42",
+ "updated": "2026-12-03T08:35:52"
+}

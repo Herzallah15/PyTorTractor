@@ -66,3 +66,6 @@ DiagramGenerator.py
 Main/Elysium_Results.ipynb
 Main/Unit_Tests_Home.py
 Main/*.py
+
+# Reference Wick contractions (test/make_wick_reference.py)
+!test/wick_reference/diagrams/*.hdf5
