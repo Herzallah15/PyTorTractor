@@ -9,7 +9,7 @@ Typical use::
 Time-slice labels: ``0`` = source, ``1`` = sink, ``2``/``3`` = current insertions.
 """
 
-from itertools import combinations
+from itertools import combinations, permutations
 
 from ..logs import get_logger
 from .diagrams import dgrm, dgrm_container, einzigartige_prpgtrs, prpgtr, sgn_dgrm, tl_ff_prp
@@ -51,17 +51,23 @@ def creatograms(quarkline):
     def contractor(list1, list2):
         if len(list1) != len(list2):
             raise ErrorType("unequal number of q and qbar")
+        # A valid set of propagators contracts every quark of list1 with a different
+        # antiquark of list2, so it is an ordered choice of len(list1) antiquarks.  These are
+        # generated in the order in which itertools.combinations returned the valid sets
+        # before (row by row, lexicographic in the antiquark index), so that the diagrams,
+        # their propagators and everything downstream keep the same order.  The uniqueness
+        # check is kept, so the result is the same as before in every case.
         number_of_prp = len(list1)
-        contracted_list = []
-        for quark1 in list1:
-            for quark2 in list2:
-                nff = quark1.gff() * quark2.gff()
-                contracted_list.append(prpgtr(nff, quark1, quark2))
-        return [
-            dgrm(tl_ff_prp(*komb), *komb)
-            for komb in combinations(contracted_list, number_of_prp)
-            if einzigartige_prpgtrs(*komb)
+        contracted = [
+            [prpgtr(quark1.gff() * quark2.gff(), quark1, quark2) for quark2 in list2]
+            for quark1 in list1
         ]
+        diagrams = []
+        for permutation in permutations(range(len(list2)), number_of_prp):
+            komb = tuple(contracted[row][column] for row, column in enumerate(permutation))
+            if einzigartige_prpgtrs(*komb):
+                diagrams.append(dgrm(tl_ff_prp(*komb), *komb))
+        return diagrams
 
     sets_of_flvr = {}
     flavorlist = []
@@ -342,6 +348,93 @@ def DiagramRewriter(diagram, prslst):
     return dgrm(factor, *nwprp)
 
 
+def _exchange_map(exchanging_pair_list):
+    """Quark key -> quark it is replaced with, as in ``DiagramRewriter`` (first pair wins)."""
+    replacement = {}
+    for pair in exchanging_pair_list:
+        q1, q2 = pair.sq1(), pair.sq2()
+        replacement.setdefault(q1.gqrktprp(), q2)
+        replacement.setdefault(q2.gqrktprp(), q1)
+    return replacement
+
+
+def _rewritten_key(diagram, replacement):
+    """``DiagramRewriter(diagram, pairs).gkey()`` without building the diagram, or ``None``
+    if the rewritten diagram contains a quark twice (it cannot be equal to any diagram)."""
+    properties = []
+    used = set()
+    for propagator in diagram.prpgtrs:
+        quark1, quark2 = propagator.gqrk1(), propagator.gqrk2()
+        quark1 = replacement.get(quark1.gqrktprp(), quark1)
+        quark2 = replacement.get(quark2.gqrktprp(), quark2)
+        if quark1.gflvr()[-1] == "B":
+            bar, nbar = quark1, quark2
+        else:
+            bar, nbar = quark2, quark1
+        k_nbar, k_bar = nbar.gqrktprp(), bar.gqrktprp()
+        if k_nbar in used or k_bar in used:
+            return None
+        used.add(k_nbar)
+        used.add(k_bar)
+        properties.append(k_nbar + k_bar)
+    return (len(properties), frozenset(properties))
+
+
+def merge_exchanged_diagrams(diagrams, exchanging_pair_lists):
+    """Add every diagram to the first earlier diagram it equals after one of the quark
+    exchanges in ``exchanging_pair_lists`` (rewritten with ``DiagramRewriter``).
+
+    Same result as comparing every later diagram with every earlier representative and
+    trying the exchanges in their order: the representatives, the exchange that is used
+    (the first one that matches) and the order of the additions are the same.  Instead of
+    comparing pairs, the keys of all rewritten diagrams are looked up in a dictionary.
+    """
+    # An exchange that acts like an earlier one is never the first to match, and an
+    # exchange that sends two quarks to the same quark never gives a diagram if every
+    # diagram contains both quarks (then the rewritten diagram contains a quark twice).
+    # Such exchanges are left out; the numbers of the others are kept.
+    exchanged_quarks = {pair.sq1().gqrktprp() for pair_list in exchanging_pair_lists for pair in pair_list}
+    exchanged_quarks |= {pair.sq2().gqrktprp() for pair_list in exchanging_pair_lists for pair in pair_list}
+    in_every_diagram = all(
+        exchanged_quarks <= {key for propagator in diagram.prpgtrs
+                             for key in (propagator.gqrk1().gqrktprp(), propagator.gqrk2().gqrktprp())}
+        for diagram in diagrams
+    )
+    replacements = []
+    acting = set()
+    for number, pair_list in enumerate(exchanging_pair_lists):
+        replacement = _exchange_map(pair_list)
+        targets = [quark.gqrktprp() for quark in replacement.values()]
+        if in_every_diagram and len(set(targets)) < len(targets):
+            continue
+        action = frozenset((key, quark.gqrktprp()) for key, quark in replacement.items())
+        if action in acting:
+            continue
+        acting.add(action)
+        replacements.append((number, replacement))
+    # rewritten key -> {diagram index: first exchange (index) that produces this key}
+    index = {}
+    for i2, diagram in enumerate(diagrams):
+        for number, replacement in replacements:
+            key = _rewritten_key(diagram, replacement)
+            if key is not None:
+                index.setdefault(key, {}).setdefault(i2, number)
+    merged = []
+    seen = set()
+    counter = 0
+    for i1, diagram in enumerate(diagrams):
+        if i1 in seen:
+            continue
+        merged.append(diagram)
+        candidates = index.get(diagram.gkey(), {})
+        for i2 in sorted(i for i in candidates if i > i1 and i not in seen):
+            rewritten_diagram = DiagramRewriter(diagrams[i2], exchanging_pair_lists[candidates[i2]])
+            counter += 1
+            merged[-1] = merged[-1] + rewritten_diagram
+            seen.add(i2)
+    return merged, counter
+
+
 class pair_and_sign:
     def __init__(self, quark1, quark2):
         self.quark1 = quark1
@@ -605,27 +698,7 @@ class wicktract:
         extract_colbaryons_pairs = self.squark_pair()
         if len(extract_colbaryons_pairs) != 0:
             sp1 = sp1.gdgrms() if do_extra_simplification else sp1.gdiagrams()
-            simsp1 = []
-            seen = set()
-            counter = 0
-            for i1 in range(len(sp1)):
-                if i1 in seen:
-                    continue
-                else:
-                    simsp1.append(sp1[i1])
-                for i2 in range(i1 + 1, len(sp1)):
-                    if i2 in seen:
-                        continue
-                    for exchanging_pair_list in extract_colbaryons_pairs:
-                        rewritten_diagram = DiagramRewriter(sp1[i2], exchanging_pair_list)
-                        if sp1[i1] == rewritten_diagram:
-                            log.debug(f"Diagram {i2} has been added to diagram {i1}")
-                            counter += 1
-                            simsp1[-1] = simsp1[-1] + rewritten_diagram
-                            seen.add(i2)
-                            break
-                if i1 % 10 == 0 and i1 != 0:
-                    log.info(f"****** Simplifying went through diagram {i1} ******")
+            simsp1, counter = merge_exchanged_diagrams(sp1, extract_colbaryons_pairs)
             log.info(f" {counter} diagrams have been reduced")
             sp1 = (
                 dgrm_container(*simsp1).gdgrms()
@@ -685,7 +758,11 @@ class qrk_ontime:
         return self.hdrn_ontime
 
     def gqrktprp(self):
-        return (self.gtm(), self.ghdrn_n(), self.gnmbr()) + self.quark.gqrkprp()
+        try:
+            return self._qrktprp
+        except AttributeError:
+            self._qrktprp = (self.tm, self.hdrn_n, self.nmbr) + self.quark.gqrkprp()
+            return self._qrktprp
 
     def __eq__(self, other):
         return isinstance(other, qrk_ontime) and (self.gqrktprp() == other.gqrktprp())

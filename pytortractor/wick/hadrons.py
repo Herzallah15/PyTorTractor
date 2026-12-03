@@ -66,7 +66,11 @@ class qrk:
             return self.flvr
 
     def gqrkprp(self):
-        return (self.hdrn_t, self.mntm, self.light_quarks_finder(), self.qrk_hdrn_p)
+        try:
+            return self._qrkprp
+        except AttributeError:
+            self._qrkprp = (self.hdrn_t, self.mntm, self.light_quarks_finder(), self.qrk_hdrn_p)
+            return self._qrkprp
 
     def __eq__(self, other):
         if isinstance(other, qrk):

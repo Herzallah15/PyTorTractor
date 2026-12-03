@@ -25,25 +25,21 @@ class dgrm_container:
         ]
 
     def gdgrms(self):
+        # Equal diagrams (equal keys) are added to the first one of them, in the order of
+        # the list; the result is the same as comparing every pair, without the quadratic cost.
         sp1 = list(self.dgrms)
         simsp1 = []
-        seen = set()
+        position = {}
         counter = 0
         log.info(f"Start simplifying {len(sp1)} diagrams")
-        for i1 in range(len(sp1)):
-            if i1 in seen:
-                continue
+        for diagram in sp1:
+            key = diagram.gkey() if isinstance(diagram, dgrm) else ("not a diagram", id(diagram))
+            if key in position:
+                counter += 1
+                simsp1[position[key]] = simsp1[position[key]] + diagram
             else:
-                simsp1.append(sp1[i1])
-            for i2 in range(i1 + 1, len(sp1)):
-                if i2 in seen:
-                    continue
-                if sp1[i1] == sp1[i2]:
-                    counter += 1
-                    simsp1[-1] = simsp1[-1] + sp1[i2]
-                    seen.add(i2)
-            if i1 % 100 == 0 and i1 != 0:
-                log.info(f"*** Simplifying went through diagram {i1} ***")
+                position[key] = len(simsp1)
+                simsp1.append(diagram)
         log.info(f" {counter} diagrams have been reduced")
         return [diagram for diagram in simsp1 if isinstance(diagram, dgrm) and diagram.gff() != 0]
 
@@ -127,7 +123,11 @@ class prpgtr:
             raise TypeError(f"Error: Undefined multiplication with a propagator")
 
     def gproperties(self):
-        return self.gnbar().gqrktprp() + self.gbar().gqrktprp()
+        try:
+            return self._properties
+        except AttributeError:
+            self._properties = self.gnbar().gqrktprp() + self.gbar().gqrktprp()
+            return self._properties
 
     def __eq__(self, other):
         return isinstance(other, prpgtr) and self.gproperties() == other.gproperties()
@@ -280,12 +280,14 @@ class dgrm:
         else:
             raise TypeError("Undefined addition +operator with diagrams")
 
+    def gkey(self):
+        """Number of propagators and set of their properties: two diagrams are equal
+        (``==``) exactly if their keys are equal."""
+        try:
+            return self._key
+        except AttributeError:
+            self._key = (len(self.prpgtrs), frozenset(p.gproperties() for p in self.prpgtrs))
+            return self._key
+
     def __eq__(self, other):
-        if isinstance(other, dgrm) and len(self.gpropagators()) == len(other.gpropagators()):
-            prps_in_self = tuple(propagator.gproperties() for propagator in self.gpropagators())
-            prps_in_other = tuple(propagator.gproperties() for propagator in other.gpropagators())
-            # prps_in_self  = tuple(item[0] if isinstance(item, tuple) and len(item) == 1 else item for item in prps_in_self)
-            # prps_in_other = tuple(item[0] if isinstance(item, tuple) and len(item) == 1 else item for item in prps_in_other)
-            return set(prps_in_self) == set(prps_in_other)
-        else:
-            return False
+        return isinstance(other, dgrm) and self.gkey() == other.gkey()
